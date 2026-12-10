@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "sku": "SKU-A",
+      "name": "Gum 10pk",
+      "visualNotes": "Green pack with white text"
+    },
+    {
+      "sku": "SKU-B",
+      "name": "Mint Roll",
+      "visualNotes": "Blue roll packaging"
+    },
+    {
+      "sku": "SKU-C",
+      "name": "Candy Box",
+      "visualNotes": "Red box with yellow logo"
+    },
+    {
+      "sku": "SKU-D",
+      "name": "Choco Bar",
+      "visualNotes": "Yellow wrapper"
+    }
+  ]
+}

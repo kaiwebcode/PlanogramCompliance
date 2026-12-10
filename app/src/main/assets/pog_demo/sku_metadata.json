@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "sku": "DEMO-SK-PUR",
+      "name": "Skittles purple bag",
+      "visualNotes": "Purple pouch with Skittles logo; exact flavor and weight not verified."
+    },
+    {
+      "sku": "DEMO-SK-GRN",
+      "name": "Skittles green bag",
+      "visualNotes": "Green pouch with Skittles logo; exact flavor and weight not verified."
+    },
+    {
+      "sku": "DEMO-SK-RED",
+      "name": "Skittles red bag",
+      "visualNotes": "Red rainbow pouch with Skittles logo; exact flavor and weight not verified."
+    },
+    {
+      "sku": "DEMO-MAL-BAG",
+      "name": "Maltesers red bag",
+      "visualNotes": "Red pouch, diagonal Maltesers lettering."
+    },
+    {
+      "sku": "DEMO-MM-BRN",
+      "name": "M&M’s brown bag",
+      "visualNotes": "Brown pouch with m&m’s lettering; exact variant not verified."
+    },
+    {
+      "sku": "DEMO-MM-YEL",
+      "name": "M&M’s yellow bag",
+      "visualNotes": "Yellow pouch with m&m’s lettering; exact variant not verified."
+    },
+    {
+      "sku": "DEMO-GAL-GOLD",
+      "name": "Galaxy gold-design box",
+      "visualNotes": "Cream box with Galaxy lettering and gold swirl; exact variant not verified."
+    },
+    {
+      "sku": "DEMO-GAL-DARK",
+      "name": "Galaxy dark-design box",
+      "visualNotes": "Cream box with dark chocolate swirl and Galaxy lettering."
+    },
+    {
+      "sku": "DEMO-GAL-FLUTE",
+      "name": "Galaxy Flutes box",
+      "visualNotes": "Cream box with Galaxy Flutes text."
+    },
+    {
+      "sku": "DEMO-EXTRA-BLU",
+      "name": "Extra blue tub",
+      "visualNotes": "Small blue-labeled Extra container."
+    },
+    {
+      "sku": "DEMO-EXTRA-GRN",
+      "name": "Extra green tub",
+      "visualNotes": "Small green-labeled Extra container."
+    },
+    {
+      "sku": "DEMO-BOUNTY",
+      "name": "Bounty display box",
+      "visualNotes": "Blue and cream Bounty tray or box."
+    },
+    {
+      "sku": "DEMO-SNICKERS",
+      "name": "Snickers display box",
+      "visualNotes": "Brown display carton with Snickers logo."
+    },
+    {
+      "sku": "DEMO-MARS",
+      "name": "Mars display box",
+      "visualNotes": "Black display carton with Mars logo."
+    },
+    {
+      "sku": "DEMO-TWIX",
+      "name": "Twix display box",
+      "visualNotes": "Yellow and dark display carton with Twix logo; exact variant not verified."
+    },
+    {
+      "sku": "DEMO-RIPPLE",
+      "name": "Galaxy Ripple display box",
+      "visualNotes": "Cream Galaxy Ripple box."
+    },
+    {
+      "sku": "DEMO-MAMBA",
+      "name": "Mamba product box",
+      "visualNotes": "Colorful Mamba display box; several variants visible."
+    },
+    {
+      "sku": "DEMO-MINSTRELS",
+      "name": "Galaxy Minstrels display box",
+      "visualNotes": "Cream carton with Minstrels lettering."
+    }
+  ]
+}

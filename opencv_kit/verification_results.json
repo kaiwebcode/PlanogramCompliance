@@ -1,0 +1,90 @@
+[
+  {
+    "test": "Provided actual photograph",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      11,
+      3,
+      0,
+      3
+    ],
+    "passed": true
+  },
+  {
+    "test": "Approved image as actual",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      14,
+      0,
+      0,
+      0
+    ],
+    "passed": true
+  },
+  {
+    "test": "Wrong SKU inserted into missing position",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      11,
+      3,
+      0,
+      2
+    ],
+    "passed": true
+  },
+  {
+    "test": "Correct SKU restored",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      12,
+      2,
+      0,
+      2
+    ],
+    "passed": true
+  },
+  {
+    "test": "Unrecognizable occupied slot",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      13,
+      0,
+      1,
+      0
+    ],
+    "passed": true
+  },
+  {
+    "test": "Unrelated blank image",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "counts_match_mismatch_uncertain_missing": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "passed": true
+  },
+  {
+    "test": "Rescaled sample",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      11,
+      3,
+      0,
+      3
+    ],
+    "passed": true
+  },
+  {
+    "test": "Blurred product",
+    "status": "ANALYZED",
+    "counts_match_mismatch_uncertain_missing": [
+      13,
+      0,
+      1,
+      0
+    ],
+    "passed": true
+  }
+]
