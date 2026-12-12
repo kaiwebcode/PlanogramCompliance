@@ -1,0 +1,789 @@
+{
+  "display_id": "ACH025",
+  "coordinate_system": "normalized xyxy on original images",
+  "provenance": "manual image annotations, provisional; not retailer-supplied placement data",
+  "expected_slots": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.2696573,
+        0.1692708,
+        0.3664315
+      ],
+      "visual_variant": "honey_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.1692708,
+        0.2696573,
+        0.3385417,
+        0.3664315
+      ],
+      "visual_variant": "honey_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "box": [
+        0.3385417,
+        0.2696573,
+        0.5065104,
+        0.3664315
+      ],
+      "visual_variant": "multigrain_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "box": [
+        0.5065104,
+        0.2696573,
+        0.6705729,
+        0.3664315
+      ],
+      "visual_variant": "multigrain_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "box": [
+        0.6705729,
+        0.2696573,
+        0.8359375,
+        0.3664315
+      ],
+      "visual_variant": "kitkat_hazelnut",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "box": [
+        0.8359375,
+        0.2696573,
+        1.0,
+        0.3664315
+      ],
+      "visual_variant": "kitkat_hazelnut",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.3971774,
+        0.1705729,
+        0.4929435
+      ],
+      "visual_variant": "honey_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "box": [
+        0.1705729,
+        0.3971774,
+        0.3385417,
+        0.4929435
+      ],
+      "visual_variant": "honey_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.3385417,
+        0.3971774,
+        0.5065104,
+        0.4929435
+      ],
+      "visual_variant": "multigrain_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.5065104,
+        0.3971774,
+        0.671875,
+        0.4929435
+      ],
+      "visual_variant": "multigrain_cheerios",
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "box": [
+        0.671875,
+        0.3971774,
+        0.8385417,
+        0.4929435
+      ],
+      "visual_variant": "kitkat_hazelnut",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "box": [
+        0.8385417,
+        0.3971774,
+        1.0,
+        0.4929435
+      ],
+      "visual_variant": "kitkat_hazelnut",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.5246976,
+        0.1692708,
+        0.6199597
+      ],
+      "visual_variant": "trix",
+      "family": "trix"
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "box": [
+        0.1692708,
+        0.5246976,
+        0.3385417,
+        0.6199597
+      ],
+      "visual_variant": "trix",
+      "family": "trix"
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "box": [
+        0.3385417,
+        0.5246976,
+        0.5065104,
+        0.6199597
+      ],
+      "visual_variant": "cookie_crisp",
+      "family": "cookie_crisp"
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "box": [
+        0.5065104,
+        0.5246976,
+        0.6744792,
+        0.6199597
+      ],
+      "visual_variant": "cookie_crisp",
+      "family": "cookie_crisp"
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "box": [
+        0.6744792,
+        0.5246976,
+        0.8385417,
+        0.6199597
+      ],
+      "visual_variant": "kitkat_other",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "box": [
+        0.8385417,
+        0.5246976,
+        1.0,
+        0.6199597
+      ],
+      "visual_variant": "kitkat_other",
+      "family": "kitkat"
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.6365927,
+        0.1705729,
+        0.7373992
+      ],
+      "visual_variant": "chocapic_value",
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "box": [
+        0.1705729,
+        0.6365927,
+        0.3398438,
+        0.7373992
+      ],
+      "visual_variant": "chocapic_promo",
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "box": [
+        0.3398438,
+        0.6365927,
+        0.5078125,
+        0.7373992
+      ],
+      "visual_variant": "chocapic",
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "box": [
+        0.5078125,
+        0.6365927,
+        0.6796875,
+        0.7373992
+      ],
+      "visual_variant": "chocapic",
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "box": [
+        0.6796875,
+        0.6365927,
+        0.8424479,
+        0.7373992
+      ],
+      "visual_variant": "lion_triple",
+      "family": "lion"
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "box": [
+        0.8424479,
+        0.6365927,
+        1.0,
+        0.7373992
+      ],
+      "visual_variant": "lion_triple",
+      "family": "lion"
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.7726815,
+        0.1705729,
+        0.8644153
+      ],
+      "visual_variant": "cini_minis",
+      "family": "cini_minis"
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "box": [
+        0.1705729,
+        0.7726815,
+        0.3385417,
+        0.8644153
+      ],
+      "visual_variant": "cini_minis",
+      "family": "cini_minis"
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "box": [
+        0.3385417,
+        0.7726815,
+        0.5065104,
+        0.8644153
+      ],
+      "visual_variant": "cocoa_puffs",
+      "family": "cocoa_puffs"
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "box": [
+        0.5065104,
+        0.7726815,
+        0.6757812,
+        0.8644153
+      ],
+      "visual_variant": "cocoa_puffs",
+      "family": "cocoa_puffs"
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "box": [
+        0.6757812,
+        0.7726815,
+        0.8411458,
+        0.8644153
+      ],
+      "visual_variant": "lion_caramel",
+      "family": "lion"
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "box": [
+        0.8411458,
+        0.7726815,
+        1.0,
+        0.8644153
+      ],
+      "visual_variant": "lion_caramel",
+      "family": "lion"
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "box": [
+        0.0039062,
+        0.8946573,
+        0.171875,
+        0.9944556
+      ],
+      "visual_variant": "nesquik_regular",
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "box": [
+        0.171875,
+        0.8946573,
+        0.3580729,
+        0.9944556
+      ],
+      "visual_variant": "nesquik_alphabet",
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "box": [
+        0.3580729,
+        0.8946573,
+        0.5598958,
+        0.9944556
+      ],
+      "visual_variant": "nesquik_promo",
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "box": [
+        0.5598958,
+        0.8946573,
+        0.7786458,
+        0.9944556
+      ],
+      "visual_variant": "nesquik_regular_alt",
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "box": [
+        0.7786458,
+        0.8946573,
+        1.0,
+        0.9944556
+      ],
+      "visual_variant": "nesquik_value",
+      "family": "nesquik"
+    }
+  ],
+  "actual_sample_regions": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.0956439,
+        0.0113475,
+        0.2310606,
+        0.1631206
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.2320076,
+        0.012766,
+        0.3674242,
+        0.1638298
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "box": [
+        0.3683712,
+        0.0156028,
+        0.500947,
+        0.1652482
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "box": [
+        0.5018939,
+        0.0163121,
+        0.6344697,
+        0.1659574
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "box": [
+        0.6363636,
+        0.0262411,
+        0.7679924,
+        0.1666667
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "box": [
+        0.7698864,
+        0.0269504,
+        0.90625,
+        0.1673759
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "box": [
+        0.0984848,
+        0.1929078,
+        0.2272727,
+        0.3333333
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "box": [
+        0.2291667,
+        0.1957447,
+        0.3541667,
+        0.3347518
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.3560606,
+        0.1929078,
+        0.4867424,
+        0.3347518
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.4886364,
+        0.1985816,
+        0.6174242,
+        0.3368794
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "box": [
+        0.6202652,
+        0.2028369,
+        0.7518939,
+        0.3375887
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "box": [
+        0.7537879,
+        0.2049645,
+        0.8825758,
+        0.3375887
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "box": [
+        0.1155303,
+        0.3510638,
+        0.2424242,
+        0.4787234
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "box": [
+        0.2452652,
+        0.351773,
+        0.3693182,
+        0.4787234
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "box": [
+        0.3721591,
+        0.3539007,
+        0.4943182,
+        0.4815603
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "box": [
+        0.4952652,
+        0.3539007,
+        0.6174242,
+        0.4822695
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "box": [
+        0.6212121,
+        0.3595745,
+        0.7471591,
+        0.4822695
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "box": [
+        0.749053,
+        0.3595745,
+        0.874053,
+        0.4829787
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "box": [
+        0.1335227,
+        0.5035461,
+        0.25,
+        0.6510638
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "box": [
+        0.2528409,
+        0.5219858,
+        0.3693182,
+        0.6524823
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "box": [
+        0.3702652,
+        0.5219858,
+        0.4905303,
+        0.6539007
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "box": [
+        0.4924242,
+        0.5304965,
+        0.6107955,
+        0.6553191
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "box": [
+        0.6117424,
+        0.5312057,
+        0.7310606,
+        0.6560284
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "box": [
+        0.7329545,
+        0.5319149,
+        0.8522727,
+        0.6560284
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "box": [
+        0.1354167,
+        0.6716312,
+        0.25,
+        0.787234
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "box": [
+        0.250947,
+        0.6737589,
+        0.3645833,
+        0.7879433
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "box": [
+        0.3664773,
+        0.6751773,
+        0.4801136,
+        0.7886525
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "box": [
+        0.4810606,
+        0.6751773,
+        0.59375,
+        0.7914894
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "box": [
+        0.594697,
+        0.6765957,
+        0.7140152,
+        0.7929078
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "box": [
+        0.7159091,
+        0.6758865,
+        0.8333333,
+        0.793617
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "box": [
+        0.1278409,
+        0.8156028,
+        0.2386364,
+        0.9361702
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "box": [
+        0.2405303,
+        0.8191489,
+        0.3522727,
+        0.9368794
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "box": [
+        0.3551136,
+        0.8191489,
+        0.4630682,
+        0.9382979
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "box": [
+        0.4640152,
+        0.8156028,
+        0.6013258,
+        0.9397163
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "box": [
+        0.6032197,
+        0.8177305,
+        0.7395833,
+        0.9411348
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 6,
+      "box": [
+        0.7414773,
+        0.8184397,
+        0.8598485,
+        0.941844
+      ]
+    }
+  ]
+}

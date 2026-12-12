@@ -1,0 +1,192 @@
+{
+  "scope": "visual product family only, manually reviewed; row 4 position 1 partially occluded; no exact UPC verification",
+  "actual_families": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "family": "kitkat"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "family": "kitkat"
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "family": "cheerios"
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "family": "kitkat"
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "family": "kitkat"
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "family": "trix"
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "family": "trix"
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "family": "cookie_crisp"
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "family": "cookie_crisp"
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "family": "lion"
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "family": "lion"
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "family": "chocapic"
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "family": "cini_minis"
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "family": "cini_minis"
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "family": "lion"
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "family": "nesquik"
+    },
+    {
+      "shelf": 6,
+      "position": 6,
+      "family": "nesquik"
+    }
+  ],
+  "notes": [
+    "Rows 1\u20132 Cheerios packaging changed; Multigrain missing from 12-row catalogue as distinct article.",
+    "Row 3 KitKat replaced by Lion at family level.",
+    "Row 4 planned Lion area occupied by Chocapic.",
+    "Row 5 planned Cocoa Puffs and Lion differ from actual Lion and Nesquik.",
+    "Row 6 five planned fronts vs six visible actual fronts; exact correspondence unresolved."
+  ]
+}

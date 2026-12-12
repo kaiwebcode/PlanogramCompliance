@@ -5,12 +5,19 @@ import org.json.JSONArray
 import org.json.JSONObject
 import org.json.JSONTokener
 
-internal data class Sku(val id: String, val name: String, val visualNotes: String?)
+internal data class Sku(
+    val id: String,
+    val name: String,
+    val visualNotes: String? = null,
+    val upcCode: String? = null,
+    val articleNo: String? = null,
+    val available: Boolean = true
+)
 
 internal enum class Presence { IDENTIFIED, EMPTY, UNKNOWN, OUTSIDE_CATALOG }
 internal enum class Alignment { PLANNED, EXTRA, UNALIGNED }
 internal enum class Verdict(val label: String) {
-    MATCH("Match"), MISMATCH("Mismatch"), UNCERTAIN("Uncertain"),
+    MATCH("Match"), MISMATCH("Mismatch"), EXTRA_FACING("Extra Facing"), UNCERTAIN("Uncertain"),
 }
 
 internal data class Position(val shelf: Int, val number: Int)

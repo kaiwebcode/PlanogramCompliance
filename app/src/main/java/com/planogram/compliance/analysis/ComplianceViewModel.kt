@@ -29,7 +29,13 @@ import kotlinx.coroutines.withContext
 internal enum class Step { APPROVED, CAPTURE, RESULT }
 internal const val MAX_REFERENCES = 8
 
+internal enum class ActiveDataset(val label: String, val description: String) {
+    ACH025("ACH025 Real Retail", "Cereal Display (SIFT + RANSAC Baseline)"),
+    PG001("PG001 Confectionery", "Confectionery Display (Template Matching Regression Fixture)")
+}
+
 internal data class ComplianceState(
+    val activeDataset: ActiveDataset = ActiveDataset.ACH025,
     val step: Step = Step.APPROVED,
     val expected: Bitmap? = null,
     val actual: Bitmap? = null,
@@ -39,6 +45,8 @@ internal data class ComplianceState(
     val skuSummaries: List<SkuFacingSummary> = emptyList(),
     val alignmentReliable: Boolean = true,
     val compliancePercent: Double? = null,
+    val familyCompliancePercent: Double? = null,
+    val extraFacings: Int = 0,
     val insufficientReason: String? = null,
     val busy: String? = null,
     val error: String? = null,
@@ -59,16 +67,36 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
 
     fun error(message: String) = mutableState.update { it.copy(error = message) }
 
+    fun selectDataset(dataset: ActiveDataset) {
+        if (state.value.busy != null || state.value.activeDataset == dataset) return
+        mutableState.update {
+            it.copy(
+                activeDataset = dataset,
+                step = Step.APPROVED,
+                findings = emptyList(),
+                skuSummaries = emptyList(),
+                isAligning = false,
+                error = null
+            )
+        }
+        loadSampleData()
+    }
+
     fun loadSampleData() {
-        work("Loading PG001 sample display & metadata…", "Could not load PG001 sample assets.") {
+        val dataset = state.value.activeDataset
+        val msg = "Loading ${dataset.label} sample display & metadata…"
+        work(msg, "Could not load sample assets.") {
             val expectedBitmap = withContext(Dispatchers.IO) {
-                OfflineAnalysis.loadExpectedBitmap(app)
+                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ExpectedBitmap(app)
+                else OfflineAnalysis.loadExpectedBitmap(app)
             }
             val actualBitmap = withContext(Dispatchers.IO) {
-                OfflineAnalysis.loadActualBitmap(app)
+                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ActualBitmap(app)
+                else OfflineAnalysis.loadActualBitmap(app)
             }
             val catalog = withContext(Dispatchers.IO) {
-                OfflineAnalysis.loadCatalog(app)
+                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025Catalog(app)
+                else OfflineAnalysis.loadCatalog(app)
             }
             mutableState.update {
                 it.copy(
@@ -78,16 +106,18 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
                     isSample = true,
                     alignmentReliable = true,
                     isAligning = false,
-                    error = null,
+                    error = null
                 )
             }
         }
     }
 
     fun restoreSamplePhoto() {
+        val dataset = state.value.activeDataset
         work("Restoring sample actual photo…", "Could not restore sample photo.") {
             val actualBitmap = withContext(Dispatchers.IO) {
-                OfflineAnalysis.loadActualBitmap(app)
+                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ActualBitmap(app)
+                else OfflineAnalysis.loadActualBitmap(app)
             }
             mutableState.update {
                 it.copy(
@@ -269,10 +299,24 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         val expected = input.expected ?: return
         val actual = input.actual ?: return
         if (input.catalog.isEmpty()) return
-        work("Running OpenCV template matching analysis…", "Analysis failed. Try again.") {
-            val result = OfflineAnalysis.analyze(app, expected, actual, input.catalog, corners) { status ->
-                mutableState.update { it.copy(busy = status) }
+
+        val msg = if (input.activeDataset == ActiveDataset.ACH025) {
+            "Running OpenCV SIFT feature matching & RANSAC verification…"
+        } else {
+            "Running OpenCV template matching analysis…"
+        }
+
+        work(msg, "Analysis failed. Try again.") {
+            val result = if (input.activeDataset == ActiveDataset.ACH025) {
+                OfflineAnalysis.analyzeAch025(
+                    app, expected, actual, input.catalog, corners, input.isSample
+                ) { status -> mutableState.update { it.copy(busy = status) } }
+            } else {
+                OfflineAnalysis.analyze(
+                    app, expected, actual, input.catalog, corners
+                ) { status -> mutableState.update { it.copy(busy = status) } }
             }
+
             if (result.needsAlignment) {
                 mutableState.update {
                     it.copy(
@@ -291,6 +335,8 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
                         skuSummaries = result.skuFacingSummaries,
                         alignmentReliable = result.alignmentReliable,
                         compliancePercent = result.compliancePercent,
+                        familyCompliancePercent = result.familyCompliancePercent,
+                        extraFacings = result.extraFacings,
                         insufficientReason = result.reason
                     )
                 }

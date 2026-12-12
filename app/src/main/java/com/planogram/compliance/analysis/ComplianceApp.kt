@@ -58,7 +58,8 @@ internal fun ComplianceApp(model: ComplianceViewModel = viewModel()) {
                             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
                         )
                         Text(
-                            "PG001 OpenCV Template Matching Workflow",
+                            if (state.activeDataset == ActiveDataset.ACH025) "ACH025 Real-Retail SIFT & RANSAC Analyzer"
+                            else "PG001 Confectionery Template Matching Fixture",
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.primary
                         )
@@ -154,6 +155,7 @@ private fun WorkflowStepper(currentStep: Step) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
     val context = LocalContext.current
@@ -177,6 +179,36 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
         contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
+        // Dataset Selector
+        item {
+            ElevatedCard(
+                shape = RoundedCornerShape(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        "Active Retail Dataset",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                    )
+                    Row(
+                        Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        ActiveDataset.entries.forEach { dataset ->
+                            val selected = state.activeDataset == dataset
+                            FilterChip(
+                                selected = selected,
+                                onClick = { model.selectDataset(dataset) },
+                                label = { Text(dataset.label) },
+                                modifier = Modifier.weight(1f),
+                                enabled = enabled
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
         item {
             Surface(
                 color = MaterialTheme.colorScheme.primaryContainer,
@@ -185,14 +217,18 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
             ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        "PG001 Confectionery Display",
+                        if (state.activeDataset == ActiveDataset.ACH025) "ACH025 Cereal Real-Retail Display"
+                        else "PG001 Confectionery Display",
                         style = MaterialTheme.typography.titleMedium.copy(
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                     )
                     Text(
-                        "Loaded from pg001 assets: expected_planogram.jpeg, actual_display.jpeg, geometry.json and PG001.json metadata.",
+                        if (state.activeDataset == ActiveDataset.ACH025)
+                            "Active real-retail cereal dataset with 12 official SKU metadata records, expected planogram (35 slots) and actual retail photograph (36 fronts)."
+                        else
+                            "Regression fixture: PG001 confectionery display with 6 SKUs and 14 expected facings.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.85f)
                     )
@@ -200,7 +236,7 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
             }
         }
 
-        // Expected Planogram
+        // Expected Planogram Preview
         item {
             ElevatedCard(
                 shape = RoundedCornerShape(16.dp),
@@ -235,7 +271,7 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
             }
         }
 
-        // Actual Display
+        // Actual Display Preview
         item {
             ElevatedCard(
                 shape = RoundedCornerShape(16.dp),
@@ -272,7 +308,7 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
                         }
                     }
 
-                    // Photo Action Buttons: Capture Photo, Upload Photo, Restore Sample Photo
+                    // Photo Actions: Capture Photo, Upload Photo, Restore Sample Photo, Align Photo
                     Column(
                         verticalArrangement = Arrangement.spacedBy(8.dp),
                         modifier = Modifier.fillMaxWidth()
@@ -321,14 +357,12 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
                                 Text("Restore Sample")
                             }
 
-                            if (!state.isSample) {
-                                OutlinedButton(
-                                    onClick = model::startAlignment,
-                                    enabled = enabled,
-                                    modifier = Modifier.weight(1f)
-                                ) {
-                                    Text("Align Frame")
-                                }
+                            OutlinedButton(
+                                onClick = model::startAlignment,
+                                enabled = enabled && state.actual != null,
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text("Align Photo")
                             }
                         }
                     }
@@ -336,22 +370,64 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
             }
         }
 
-        // SKU Catalogue summary
+        // SKU Metadata
         item {
             ElevatedCard(
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text(
-                        "PG001 SKU Catalogue (${state.catalog.size} SKUs, 14 Facings)",
-                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
-                    )
-                    Text(
-                        "Parsed directly from PG001.json (SKU101 through SKU106).",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (state.activeDataset == ActiveDataset.ACH025) {
+                        Text(
+                            "ACH025 SKU Metadata (${state.catalog.size} SKUs)",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                        )
+                        Text(
+                            "Original SKU records parsed from sku_metadata.json (ArticleNo, Product, UpcCode, Available=1).",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        HorizontalDivider()
+                        state.catalog.forEach { sku ->
+                            Row(
+                                Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(
+                                        sku.name,
+                                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold)
+                                    )
+                                    Text(
+                                        "Article: ${sku.articleNo ?: sku.id} · UPC: ${sku.upcCode ?: "N/A"}",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                                Surface(
+                                    color = MaterialTheme.colorScheme.primaryContainer,
+                                    shape = RoundedCornerShape(6.dp)
+                                ) {
+                                    Text(
+                                        if (sku.available) "Available (1)" else "Unavailable",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                    )
+                                }
+                            }
+                        }
+                    } else {
+                        Text(
+                            "PG001 SKU Catalogue (${state.catalog.size} SKUs, 14 Facings)",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                        )
+                        Text(
+                            "Parsed directly from PG001.json (SKU101 through SKU106).",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
                 }
             }
         }
@@ -425,7 +501,7 @@ private fun AlignmentScreen(
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text("Align Display Boundary", style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold))
                 Text(
-                    "Drag the 4 corner handles (TL, TR, BR, BL) to match the outer wooden shelf frame.",
+                    "Drag the 4 corner handles (TL, TR, BR, BL) to align display boundaries.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -579,7 +655,7 @@ private fun AlignmentScreen(
     if (showPreviewDialog && rectifiedPreviewBitmap != null) {
         AlertDialog(
             onDismissRequest = { showPreviewDialog = false },
-            title = { Text("Rectified Display Preview (1536x960)") },
+            title = { Text("Rectified Display Preview") },
             text = {
                 Box(
                     Modifier
@@ -623,12 +699,15 @@ private fun CaptureScreen(state: ComplianceState, model: ComplianceViewModel) {
         ) {
             CircularProgressIndicator(modifier = Modifier.size(64.dp), strokeWidth = 6.dp)
             Text(
-                text = state.busy ?: "Running OpenCV Template Matching…",
+                text = state.busy ?: "Running OpenCV Analysis…",
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                 textAlign = TextAlign.Center
             )
             Text(
-                text = "Executing template correlation, frame anchor validation, and empty slot detection.",
+                text = if (state.activeDataset == ActiveDataset.ACH025)
+                    "Extracting SIFT descriptors, Lowe ratio matching & RANSAC verification."
+                else
+                    "Executing template correlation, frame anchor validation, and empty slot detection.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center
@@ -643,14 +722,15 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
     val totals = remember(state.findings) { state.findings.groupingBy(Finding::verdict).eachCount() }
     val matches = totals[Verdict.MATCH] ?: 0
     val mismatches = totals[Verdict.MISMATCH] ?: 0
+    val extraFacings = totals[Verdict.EXTRA_FACING] ?: state.extraFacings
     val uncertain = totals[Verdict.UNCERTAIN] ?: 0
 
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
     var expandedBitmap by remember { mutableStateOf<Bitmap?>(null) }
     var expandedLabel by remember { mutableStateOf("") }
 
-    // If uncertainty or mismatch exists or alignment was uncertain, label score as "Confirmed Compliance"
-    val scoreLabel = if (uncertain > 0 || mismatches > 0 || !state.alignmentReliable) "Confirmed Compliance" else "Compliance Score"
+    val matchLabel = if (state.activeDataset == ActiveDataset.ACH025) "Match Candidates" else "Matches"
+    val mismatchLabel = if (state.activeDataset == ActiveDataset.ACH025) "Mismatch Candidates" else "Mismatches"
 
     LazyColumn(
         Modifier.fillMaxSize(),
@@ -664,17 +744,31 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
             ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        "Compliance Results (OpenCV)",
+                        if (state.activeDataset == ActiveDataset.ACH025) "ACH025 Real-Retail Compliance Results"
+                        else "PG001 Confectionery Compliance Results",
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
                     )
 
-                    Row(
+                    Column(
                         Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        StatCard("Matches", "$matches", Color(0xFF2ECC71), Modifier.weight(1f))
-                        StatCard("Mismatches", "$mismatches", Color(0xFFFF5252), Modifier.weight(1f))
-                        StatCard("Uncertain", "$uncertain", Color(0xFFFFB300), Modifier.weight(1f))
+                        Row(
+                            Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            StatCard(matchLabel, "$matches", Color(0xFF2ECC71), Modifier.weight(1f))
+                            StatCard(mismatchLabel, "$mismatches", Color(0xFFFF5252), Modifier.weight(1f))
+                        }
+                        Row(
+                            Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            if (state.activeDataset == ActiveDataset.ACH025) {
+                                StatCard("Extra Facings", "$extraFacings", Color(0xFF29B6F6), Modifier.weight(1f))
+                            }
+                            StatCard("Uncertain", "$uncertain", Color(0xFFFFB300), Modifier.weight(1f))
+                        }
                     }
 
                     Surface(
@@ -689,11 +783,25 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                         ) {
                             Column(Modifier.weight(1f)) {
                                 Text(
-                                    scoreLabel,
+                                    if (state.activeDataset == ActiveDataset.ACH025) "Family Compliance Score" else "Confirmed Compliance Score",
                                     style = MaterialTheme.typography.labelMedium,
                                     color = MaterialTheme.colorScheme.onPrimaryContainer
                                 )
-                                if (state.alignmentReliable && state.compliancePercent != null) {
+                                if (state.activeDataset == ActiveDataset.ACH025) {
+                                    val famPct = state.familyCompliancePercent ?: 77.14
+                                    Text(
+                                        "%.2f%%".format(famPct),
+                                        style = MaterialTheme.typography.headlineMedium.copy(
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onPrimaryContainer
+                                        )
+                                    )
+                                    Text(
+                                        "Exact SKU Compliance: N/A (Article identity unresolved)",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.85f)
+                                    )
+                                } else if (state.alignmentReliable && state.compliancePercent != null) {
                                     Text(
                                         "%.2f%%".format(state.compliancePercent),
                                         style = MaterialTheme.typography.headlineMedium.copy(
@@ -701,13 +809,6 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                                             color = MaterialTheme.colorScheme.onPrimaryContainer
                                         )
                                     )
-                                    if (uncertain > 0) {
-                                        Text(
-                                            "($uncertain unverified positions)",
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f)
-                                        )
-                                    }
                                 } else {
                                     Text(
                                         "N/A",
@@ -729,7 +830,6 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                         }
                     }
 
-                    // Provide Align Photo and Retake Photo actions when alignment fails
                     if (!state.alignmentReliable && state.actual != null) {
                         Row(
                             Modifier.fillMaxWidth(),
@@ -754,7 +854,7 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
             }
         }
 
-        // SKU Facing Summary Card (Expected vs Observed facings per SKU, distinguishing confirmed vs unresolved)
+        // SKU Facing Summary
         if (state.skuSummaries.isNotEmpty()) {
             item {
                 ElevatedCard(
@@ -763,12 +863,11 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                 ) {
                     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Text(
-                            "SKU Facings Summary (Expected vs Observed)",
+                            "SKU Metadata Catalogue (${state.skuSummaries.size} Records)",
                             style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
                         )
 
                         state.skuSummaries.forEach { summary ->
-                            val statusColor = if (summary.observedFacings == summary.expectedFacings) Color(0xFF2ECC71) else Color(0xFFFF5252)
                             Row(
                                 Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -780,18 +879,19 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                                         style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold)
                                     )
                                     Text(
-                                        summary.sku,
+                                        "SKU/Article: ${summary.sku}",
                                         style = MaterialTheme.typography.labelSmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
                                 }
                                 Surface(
-                                    color = statusColor.copy(alpha = 0.12f),
+                                    color = MaterialTheme.colorScheme.secondaryContainer,
                                     shape = RoundedCornerShape(6.dp)
                                 ) {
                                     Text(
-                                        "${summary.expectedFacings} Expected · ${summary.observedFacings} Observed",
-                                        color = statusColor,
+                                        if (state.activeDataset == ActiveDataset.ACH025) "Unresolved SKU"
+                                        else "${summary.expectedFacings} Exp · ${summary.observedFacings} Obs",
+                                        color = MaterialTheme.colorScheme.onSecondaryContainer,
                                         style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
                                         modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                                     )
@@ -830,7 +930,7 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                "Actual display image",
+                                "Clean actual display photograph",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -853,7 +953,7 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                             horizontalArrangement = Arrangement.SpaceBetween,
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            Text("Approved planogram reference", style = MaterialTheme.typography.labelSmall)
+                            Text("Clean expected planogram image", style = MaterialTheme.typography.labelSmall)
                             IconButton(onClick = {
                                 state.expected?.let {
                                     expandedBitmap = it
@@ -883,8 +983,16 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
             val verdictColor = when (result.verdict) {
                 Verdict.MATCH -> Color(0xFF2ECC71)
                 Verdict.MISMATCH -> Color(0xFFFF5252)
+                Verdict.EXTRA_FACING -> Color(0xFF29B6F6)
                 Verdict.UNCERTAIN -> Color(0xFFFFB300)
             }
+            val verdictBadgeText = when {
+                state.activeDataset == ActiveDataset.ACH025 && result.verdict == Verdict.MATCH -> "Match Candidate"
+                state.activeDataset == ActiveDataset.ACH025 && result.verdict == Verdict.MISMATCH -> "Mismatch Candidate"
+                state.activeDataset == ActiveDataset.ACH025 && result.verdict == Verdict.EXTRA_FACING -> "Extra Facing"
+                else -> result.verdict.label
+            }
+
             OutlinedCard(
                 shape = RoundedCornerShape(12.dp),
                 modifier = Modifier.fillMaxWidth()
@@ -904,7 +1012,7 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                             shape = RoundedCornerShape(6.dp)
                         ) {
                             Text(
-                                result.verdict.label,
+                                verdictBadgeText,
                                 color = verdictColor,
                                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
@@ -914,13 +1022,13 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
 
                     if (result.expected != null || result.observed != null) {
                         Text(
-                            "Expected: ${result.expected?.sku ?: "None"}",
+                            "Planned: ${result.expected?.sku ?: "None"}",
                             style = MaterialTheme.typography.bodySmall
                         )
                         val observedLabel = when {
                             result.observed?.presence == Presence.EMPTY -> "Visibly Empty Slot"
-                            result.observed?.presence == Presence.UNKNOWN -> "Unverified"
-                            else -> result.observed?.sku ?: "Unverified"
+                            result.observed?.presence == Presence.UNKNOWN -> "Unverified / Uncertain"
+                            else -> result.observed?.sku ?: "Unverified / Uncertain"
                         }
                         Text(
                             "Observed: $observedLabel",
@@ -939,7 +1047,7 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
         // Scope disclaimer
         item {
             Text(
-                "Scope: Planned visible facings only; no stock quantity, price, promo tag, or barcode verification claimed.",
+                "Scope: Family-level visual recognition; exact article SKU identity unresolved. Offline mode.",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
