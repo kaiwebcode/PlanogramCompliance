@@ -1,0 +1,1295 @@
+{
+  "display_id": "AEB905",
+  "total_shelves": 6,
+  "total_expected_facings": 92,
+  "expected_slots": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "article_no": 345629,
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "upc": "4012824400658",
+      "family": "YOGI_TEA",
+      "box": [
+        0.0,
+        0.1,
+        0.0625,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "article_no": 353925,
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "upc": "96619381555",
+      "family": "ORGANICS",
+      "box": [
+        0.0625,
+        0.1,
+        0.125,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "article_no": 291475,
+      "product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "upc": "722776200063",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.125,
+        0.1,
+        0.1875,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "article_no": 391552,
+      "product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "upc": "6287012970055",
+      "family": "ORGANICS",
+      "box": [
+        0.1875,
+        0.1,
+        0.25,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "article_no": 310555,
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "upc": "8437007759723",
+      "family": "COFFEE",
+      "box": [
+        0.25,
+        0.1,
+        0.3125,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "article_no": 298475,
+      "product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+      "upc": "709993312014",
+      "family": "NATURELAND",
+      "box": [
+        0.3125,
+        0.1,
+        0.375,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 7,
+      "article_no": 345629,
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "upc": "4012824400658",
+      "family": "YOGI_TEA",
+      "box": [
+        0.375,
+        0.1,
+        0.4375,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 8,
+      "article_no": 353925,
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "upc": "96619381555",
+      "family": "ORGANICS",
+      "box": [
+        0.4375,
+        0.1,
+        0.5,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 9,
+      "article_no": 291475,
+      "product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "upc": "722776200063",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.5,
+        0.1,
+        0.5625,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 10,
+      "article_no": 391552,
+      "product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "upc": "6287012970055",
+      "family": "ORGANICS",
+      "box": [
+        0.5625,
+        0.1,
+        0.625,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 11,
+      "article_no": 310555,
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "upc": "8437007759723",
+      "family": "COFFEE",
+      "box": [
+        0.625,
+        0.1,
+        0.6875,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 12,
+      "article_no": 298475,
+      "product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+      "upc": "709993312014",
+      "family": "NATURELAND",
+      "box": [
+        0.6875,
+        0.1,
+        0.75,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 13,
+      "article_no": 345629,
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "upc": "4012824400658",
+      "family": "YOGI_TEA",
+      "box": [
+        0.75,
+        0.1,
+        0.8125,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 14,
+      "article_no": 353925,
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "upc": "96619381555",
+      "family": "ORGANICS",
+      "box": [
+        0.8125,
+        0.1,
+        0.875,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 15,
+      "article_no": 291475,
+      "product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "upc": "722776200063",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.875,
+        0.1,
+        0.9375,
+        0.22
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 16,
+      "article_no": 391552,
+      "product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "upc": "6287012970055",
+      "family": "ORGANICS",
+      "box": [
+        0.9375,
+        0.1,
+        1.0,
+        0.22
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "article_no": 375007,
+      "product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "upc": "079893677200",
+      "family": "ORGANICS",
+      "box": [
+        0.0,
+        0.22,
+        0.0625,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "article_no": 413957,
+      "product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "upc": "9300677002446",
+      "family": "ORGANICS",
+      "box": [
+        0.0625,
+        0.22,
+        0.125,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "article_no": 345636,
+      "product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "upc": "4012824403222",
+      "family": "YOGI_TEA",
+      "box": [
+        0.125,
+        0.22,
+        0.1875,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "article_no": 391387,
+      "product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "upc": "5021554001744",
+      "family": "ORGANICS",
+      "box": [
+        0.1875,
+        0.22,
+        0.25,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "article_no": 345546,
+      "product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "upc": "709993311031",
+      "family": "NATURELAND",
+      "box": [
+        0.25,
+        0.22,
+        0.3125,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "article_no": 375007,
+      "product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "upc": "079893677200",
+      "family": "ORGANICS",
+      "box": [
+        0.3125,
+        0.22,
+        0.375,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 7,
+      "article_no": 413957,
+      "product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "upc": "9300677002446",
+      "family": "ORGANICS",
+      "box": [
+        0.375,
+        0.22,
+        0.4375,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 8,
+      "article_no": 345636,
+      "product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "upc": "4012824403222",
+      "family": "YOGI_TEA",
+      "box": [
+        0.4375,
+        0.22,
+        0.5,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 9,
+      "article_no": 391387,
+      "product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "upc": "5021554001744",
+      "family": "ORGANICS",
+      "box": [
+        0.5,
+        0.22,
+        0.5625,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 10,
+      "article_no": 345546,
+      "product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "upc": "709993311031",
+      "family": "NATURELAND",
+      "box": [
+        0.5625,
+        0.22,
+        0.625,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 11,
+      "article_no": 375007,
+      "product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "upc": "079893677200",
+      "family": "ORGANICS",
+      "box": [
+        0.625,
+        0.22,
+        0.6875,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 12,
+      "article_no": 413957,
+      "product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "upc": "9300677002446",
+      "family": "ORGANICS",
+      "box": [
+        0.6875,
+        0.22,
+        0.75,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 13,
+      "article_no": 345636,
+      "product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "upc": "4012824403222",
+      "family": "YOGI_TEA",
+      "box": [
+        0.75,
+        0.22,
+        0.8125,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 14,
+      "article_no": 391387,
+      "product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "upc": "5021554001744",
+      "family": "ORGANICS",
+      "box": [
+        0.8125,
+        0.22,
+        0.875,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 15,
+      "article_no": 345546,
+      "product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "upc": "709993311031",
+      "family": "NATURELAND",
+      "box": [
+        0.875,
+        0.22,
+        0.9375,
+        0.34
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 16,
+      "article_no": 375007,
+      "product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "upc": "079893677200",
+      "family": "ORGANICS",
+      "box": [
+        0.9375,
+        0.22,
+        1.0,
+        0.34
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "article_no": 345630,
+      "product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "upc": "4012824401075",
+      "family": "YOGI_TEA",
+      "box": [
+        0.0,
+        0.34,
+        0.0714,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "article_no": 391384,
+      "product_name": "HL CSPRING ORG MATCHA GINGER TEA 4/36G",
+      "upc": "5021554001553",
+      "family": "ORGANICS",
+      "box": [
+        0.0714,
+        0.34,
+        0.1429,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "article_no": 345634,
+      "product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "upc": "4012824401341",
+      "family": "YOGI_TEA",
+      "box": [
+        0.1429,
+        0.34,
+        0.2143,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "article_no": 324670,
+      "product_name": "HL NATURELAND SPRING FLOWER HONEY 500G",
+      "upc": "709993311017",
+      "family": "NATURELAND",
+      "box": [
+        0.2143,
+        0.34,
+        0.2857,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "article_no": 424225,
+      "product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "upc": "79893162430",
+      "family": "ORGANICS",
+      "box": [
+        0.2857,
+        0.34,
+        0.3571,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "article_no": 327655,
+      "product_name": "HL ORGANIC LARDER ORGANIC HONEY FOREST 350G",
+      "upc": "6291104283350",
+      "family": "ORGANICS",
+      "box": [
+        0.3571,
+        0.34,
+        0.4286,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 7,
+      "article_no": 345633,
+      "product_name": "HL YOGI TEA FEEL PURE 30.6G",
+      "upc": "4012824401297",
+      "family": "YOGI_TEA",
+      "box": [
+        0.4286,
+        0.34,
+        0.5,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 8,
+      "article_no": 365681,
+      "product_name": "Nescafe Gold Organic 100g",
+      "upc": "7613036300827",
+      "family": "ORGANICS",
+      "box": [
+        0.5,
+        0.34,
+        0.5714,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 9,
+      "article_no": 345628,
+      "product_name": "HL YOGITEA CLASSIC 6/EA",
+      "upc": "4012824400054",
+      "family": "YOGI_TEA",
+      "box": [
+        0.5714,
+        0.34,
+        0.6429,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 10,
+      "article_no": 321557,
+      "product_name": "Sweet n Low poon for Spoon 12/40g",
+      "upc": "5011862853043",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.6429,
+        0.34,
+        0.7143,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 11,
+      "article_no": 345632,
+      "product_name": "HL YOGITEA BEDTIME 30.6G",
+      "upc": "4012824402485",
+      "family": "YOGI_TEA",
+      "box": [
+        0.7143,
+        0.34,
+        0.7857,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 12,
+      "article_no": 345630,
+      "product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "upc": "4012824401075",
+      "family": "YOGI_TEA",
+      "box": [
+        0.7857,
+        0.34,
+        0.8571,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 13,
+      "article_no": 391384,
+      "product_name": "HL CSPRING ORG MATCHA GINGER TEA 4/36G",
+      "upc": "5021554001553",
+      "family": "ORGANICS",
+      "box": [
+        0.8571,
+        0.34,
+        0.9286,
+        0.46
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 14,
+      "article_no": 345634,
+      "product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "upc": "4012824401341",
+      "family": "YOGI_TEA",
+      "box": [
+        0.9286,
+        0.34,
+        1.0,
+        0.46
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "article_no": 424226,
+      "product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+      "upc": "79893162409",
+      "family": "ORGANICS",
+      "box": [
+        0.0,
+        0.46,
+        0.0667,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "article_no": 391386,
+      "product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "upc": "5021554001614",
+      "family": "ORGANICS",
+      "box": [
+        0.0667,
+        0.46,
+        0.1333,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "article_no": 345631,
+      "product_name": "HL YOGITEA RELAX 6/EA",
+      "upc": "4012824401167",
+      "family": "YOGI_TEA",
+      "box": [
+        0.1333,
+        0.46,
+        0.2,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "article_no": 412421,
+      "product_name": "HL WATANIA ACACIA HONEY 250G",
+      "upc": "6281062553817",
+      "family": "HONEY",
+      "box": [
+        0.2,
+        0.46,
+        0.2667,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "article_no": 424223,
+      "product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "upc": "79893162416",
+      "family": "ORGANICS",
+      "box": [
+        0.2667,
+        0.46,
+        0.3333,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "article_no": 390545,
+      "product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+      "upc": "5021991941719",
+      "family": "CLIPPER_TEA",
+      "box": [
+        0.3333,
+        0.46,
+        0.4,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 7,
+      "article_no": 324671,
+      "product_name": "HL NATURELAND FOREST HNY 6/500G",
+      "upc": "709993311109",
+      "family": "NATURELAND",
+      "box": [
+        0.4,
+        0.46,
+        0.4667,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 8,
+      "article_no": 424224,
+      "product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "upc": "79893162423",
+      "family": "ORGANICS",
+      "box": [
+        0.4667,
+        0.46,
+        0.5333,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 9,
+      "article_no": 424226,
+      "product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+      "upc": "79893162409",
+      "family": "ORGANICS",
+      "box": [
+        0.5333,
+        0.46,
+        0.6,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 10,
+      "article_no": 391386,
+      "product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "upc": "5021554001614",
+      "family": "ORGANICS",
+      "box": [
+        0.6,
+        0.46,
+        0.6667,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 11,
+      "article_no": 345631,
+      "product_name": "HL YOGITEA RELAX 6/EA",
+      "upc": "4012824401167",
+      "family": "YOGI_TEA",
+      "box": [
+        0.6667,
+        0.46,
+        0.7333,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 12,
+      "article_no": 412421,
+      "product_name": "HL WATANIA ACACIA HONEY 250G",
+      "upc": "6281062553817",
+      "family": "HONEY",
+      "box": [
+        0.7333,
+        0.46,
+        0.8,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 13,
+      "article_no": 424223,
+      "product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "upc": "79893162416",
+      "family": "ORGANICS",
+      "box": [
+        0.8,
+        0.46,
+        0.8667,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 14,
+      "article_no": 390545,
+      "product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+      "upc": "5021991941719",
+      "family": "CLIPPER_TEA",
+      "box": [
+        0.8667,
+        0.46,
+        0.9333,
+        0.58
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 15,
+      "article_no": 324671,
+      "product_name": "HL NATURELAND FOREST HNY 6/500G",
+      "upc": "709993311109",
+      "family": "NATURELAND",
+      "box": [
+        0.9333,
+        0.46,
+        1.0,
+        0.58
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "article_no": 394573,
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "upc": "5060229012241",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.0,
+        0.58,
+        0.0667,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "article_no": 380835,
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "upc": "4012824404168",
+      "family": "YOGI_TEA",
+      "box": [
+        0.0667,
+        0.58,
+        0.1333,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "article_no": 345635,
+      "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "upc": "4012824401426",
+      "family": "YOGI_TEA",
+      "box": [
+        0.1333,
+        0.58,
+        0.2,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "article_no": 394573,
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "upc": "5060229012241",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.2,
+        0.58,
+        0.2667,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "article_no": 380835,
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "upc": "4012824404168",
+      "family": "YOGI_TEA",
+      "box": [
+        0.2667,
+        0.58,
+        0.3333,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "article_no": 345635,
+      "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "upc": "4012824401426",
+      "family": "YOGI_TEA",
+      "box": [
+        0.3333,
+        0.58,
+        0.4,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 7,
+      "article_no": 394573,
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "upc": "5060229012241",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.4,
+        0.58,
+        0.4667,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 8,
+      "article_no": 380835,
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "upc": "4012824404168",
+      "family": "YOGI_TEA",
+      "box": [
+        0.4667,
+        0.58,
+        0.5333,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 9,
+      "article_no": 345635,
+      "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "upc": "4012824401426",
+      "family": "YOGI_TEA",
+      "box": [
+        0.5333,
+        0.58,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 10,
+      "article_no": 394573,
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "upc": "5060229012241",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.6,
+        0.58,
+        0.6667,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 11,
+      "article_no": 380835,
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "upc": "4012824404168",
+      "family": "YOGI_TEA",
+      "box": [
+        0.6667,
+        0.58,
+        0.7333,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 12,
+      "article_no": 345635,
+      "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "upc": "4012824401426",
+      "family": "YOGI_TEA",
+      "box": [
+        0.7333,
+        0.58,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 13,
+      "article_no": 394573,
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "upc": "5060229012241",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.8,
+        0.58,
+        0.8667,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 14,
+      "article_no": 380835,
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "upc": "4012824404168",
+      "family": "YOGI_TEA",
+      "box": [
+        0.8667,
+        0.58,
+        0.9333,
+        0.7
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 15,
+      "article_no": 345635,
+      "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "upc": "4012824401426",
+      "family": "YOGI_TEA",
+      "box": [
+        0.9333,
+        0.58,
+        1.0,
+        0.7
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "article_no": 376477,
+      "product_name": "HL NATURELAND  VEGAN LABNEH 180G",
+      "upc": "709993309267",
+      "family": "NATURELAND",
+      "box": [
+        0.0,
+        0.7,
+        0.0625,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "article_no": 371553,
+      "product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+      "upc": "749921060303",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.0625,
+        0.7,
+        0.125,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "article_no": 424222,
+      "product_name": "HL O ORAGAIC CINNAMON SPICE HERBAL TEA 1.34OZ",
+      "upc": "79893160979",
+      "family": "SWEETENER_SYRUP",
+      "box": [
+        0.125,
+        0.7,
+        0.1875,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "article_no": 404211,
+      "product_name": "HL JODAIN POLYFLOR NATURAL HONEY 12/400G",
+      "upc": "8059602220684",
+      "family": "HONEY",
+      "box": [
+        0.1875,
+        0.7,
+        0.25,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "article_no": 375006,
+      "product_name": "HL O ORGANICS SYRUP BLUE AGAVE 480ML",
+      "upc": "79893677194",
+      "family": "ORGANICS",
+      "box": [
+        0.25,
+        0.7,
+        0.3125,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 6,
+      "article_no": 291638,
+      "product_name": "HL O ORGANIC D/AMBER PURE MAPLE 12/8Z",
+      "upc": "79893405704",
+      "family": "ORGANICS",
+      "box": [
+        0.3125,
+        0.7,
+        0.375,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 7,
+      "article_no": 371002,
+      "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+      "upc": "79893400426",
+      "family": "ORGANICS",
+      "box": [
+        0.375,
+        0.7,
+        0.4375,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 8,
+      "article_no": 390546,
+      "product_name": "CLIPPER ORGANIC NIGHTY NIGHT TEA BAG 50G",
+      "upc": "5021991941733",
+      "family": "CLIPPER_TEA",
+      "box": [
+        0.4375,
+        0.7,
+        0.5,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 9,
+      "article_no": 333659,
+      "product_name": "HL NATURELAND BARLEY COFFEE 9/100G",
+      "upc": "709993325014",
+      "family": "NATURELAND",
+      "box": [
+        0.5,
+        0.7,
+        0.5625,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 10,
+      "article_no": 420415,
+      "product_name": "HL PUKKA EARL GREY ORGANIC HERBAL TEA 40G",
+      "upc": "5060229011589",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.5625,
+        0.7,
+        0.625,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 11,
+      "article_no": 385812,
+      "product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+      "upc": "79893413754",
+      "family": "ORGANICS",
+      "box": [
+        0.625,
+        0.7,
+        0.6875,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 12,
+      "article_no": 412423,
+      "product_name": "HL WATANIAFLOWER HONEY 250G",
+      "upc": "6281062553800",
+      "family": "HONEY",
+      "box": [
+        0.6875,
+        0.7,
+        0.75,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 13,
+      "article_no": 376484,
+      "product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "upc": "709993311147",
+      "family": "NATURELAND",
+      "box": [
+        0.75,
+        0.7,
+        0.8125,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 14,
+      "article_no": 381347,
+      "product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+      "upc": "5065000523145",
+      "family": "PUKKA_TEA",
+      "box": [
+        0.8125,
+        0.7,
+        0.875,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 15,
+      "article_no": 391385,
+      "product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "upc": "5021554001577",
+      "family": "ORGANICS",
+      "box": [
+        0.875,
+        0.7,
+        0.9375,
+        0.88
+      ]
+    },
+    {
+      "shelf": 6,
+      "position": 16,
+      "article_no": 376477,
+      "product_name": "HL NATURELAND  VEGAN LABNEH 180G",
+      "upc": "709993309267",
+      "family": "NATURELAND",
+      "box": [
+        0.9375,
+        0.7,
+        1.0,
+        0.88
+      ]
+    }
+  ]
+}

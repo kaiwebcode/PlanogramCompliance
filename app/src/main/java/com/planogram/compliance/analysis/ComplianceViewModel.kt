@@ -31,6 +31,7 @@ internal const val MAX_REFERENCES = 8
 
 internal enum class ActiveDataset(val label: String, val description: String) {
     ACH025("ACH025 Real Retail", "Cereal Display (SIFT + RANSAC Baseline)"),
+    AEB905("AEB905 Health & Beauty", "Organic Tea & Honey Display (48 Catalogue SKUs, 6 Shelves)"),
     PG001("PG001 Confectionery", "Confectionery Display (Template Matching Regression Fixture)")
 }
 
@@ -87,16 +88,25 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         val msg = "Loading ${dataset.label} sample display & metadata…"
         work(msg, "Could not load sample assets.") {
             val expectedBitmap = withContext(Dispatchers.IO) {
-                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ExpectedBitmap(app)
-                else OfflineAnalysis.loadExpectedBitmap(app)
+                when (dataset) {
+                    ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ExpectedBitmap(app)
+                    ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ExpectedBitmap(app)
+                    ActiveDataset.PG001 -> OfflineAnalysis.loadExpectedBitmap(app)
+                }
             }
             val actualBitmap = withContext(Dispatchers.IO) {
-                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ActualBitmap(app)
-                else OfflineAnalysis.loadActualBitmap(app)
+                when (dataset) {
+                    ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ActualBitmap(app)
+                    ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ActualBitmap(app)
+                    ActiveDataset.PG001 -> OfflineAnalysis.loadActualBitmap(app)
+                }
             }
             val catalog = withContext(Dispatchers.IO) {
-                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025Catalog(app)
-                else OfflineAnalysis.loadCatalog(app)
+                when (dataset) {
+                    ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025Catalog(app)
+                    ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905Catalog(app)
+                    ActiveDataset.PG001 -> OfflineAnalysis.loadCatalog(app)
+                }
             }
             mutableState.update {
                 it.copy(
@@ -116,8 +126,11 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         val dataset = state.value.activeDataset
         work("Restoring sample actual photo…", "Could not restore sample photo.") {
             val actualBitmap = withContext(Dispatchers.IO) {
-                if (dataset == ActiveDataset.ACH025) OfflineAnalysis.loadAch025ActualBitmap(app)
-                else OfflineAnalysis.loadActualBitmap(app)
+                when (dataset) {
+                    ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ActualBitmap(app)
+                    ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ActualBitmap(app)
+                    ActiveDataset.PG001 -> OfflineAnalysis.loadActualBitmap(app)
+                }
             }
             mutableState.update {
                 it.copy(
@@ -300,19 +313,21 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         val actual = input.actual ?: return
         if (input.catalog.isEmpty()) return
 
-        val msg = if (input.activeDataset == ActiveDataset.ACH025) {
-            "Running OpenCV SIFT feature matching & RANSAC verification…"
-        } else {
-            "Running OpenCV template matching analysis…"
+        val msg = when (input.activeDataset) {
+            ActiveDataset.ACH025 -> "Running OpenCV SIFT feature matching & RANSAC verification…"
+            ActiveDataset.AEB905 -> "Running OpenCV SIFT & homography analysis for AEB905…"
+            ActiveDataset.PG001 -> "Running OpenCV template matching analysis…"
         }
 
         work(msg, "Analysis failed. Try again.") {
-            val result = if (input.activeDataset == ActiveDataset.ACH025) {
-                OfflineAnalysis.analyzeAch025(
+            val result = when (input.activeDataset) {
+                ActiveDataset.ACH025 -> OfflineAnalysis.analyzeAch025(
                     app, expected, actual, input.catalog, corners, input.isSample
                 ) { status -> mutableState.update { it.copy(busy = status) } }
-            } else {
-                OfflineAnalysis.analyze(
+                ActiveDataset.AEB905 -> OfflineAnalysis.analyzeAeb905(
+                    app, expected, actual, input.catalog, corners, input.isSample
+                ) { status -> mutableState.update { it.copy(busy = status) } }
+                ActiveDataset.PG001 -> OfflineAnalysis.analyze(
                     app, expected, actual, input.catalog, corners
                 ) { status -> mutableState.update { it.copy(busy = status) } }
             }
