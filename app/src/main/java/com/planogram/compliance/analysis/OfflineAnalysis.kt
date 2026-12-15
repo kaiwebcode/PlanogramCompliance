@@ -46,18 +46,18 @@ internal object OfflineAnalysis {
                 val item = array.getJSONObject(i)
                 val articleNo = item.optLong("ArticleNo", -1L)
                 val product = item.getString("Product")
-                val upcCode = item.optLong("UpcCode", -1L)
+                val upcCodeStr = if (!item.isNull("UpcCode")) item.get("UpcCode").toString() else null
                 val available = item.optInt("Available", 0)
                 val displayId = item.optString("DisplayID", "ACH025")
 
                 val skuId = if (articleNo > 0) articleNo.toString() else "SKU-${i + 1}"
-                val notes = "ArticleNo: $articleNo | UPC: $upcCode | Available: $available | DisplayID: $displayId"
+                val notes = "ArticleNo: $articleNo | UPC: ${upcCodeStr ?: "N/A"} | Available: $available | DisplayID: $displayId"
                 list.add(
                     Sku(
                         id = skuId,
                         name = product,
                         visualNotes = notes,
-                        upcCode = if (upcCode > 0) upcCode.toString() else null,
+                        upcCode = upcCodeStr,
                         articleNo = if (articleNo > 0) articleNo.toString() else null,
                         available = available == 1
                     )
@@ -101,7 +101,7 @@ internal object OfflineAnalysis {
         val extraFacings = jsonResult.optInt("extra_facings", 0)
         val uncertain = jsonResult.getInt("uncertain")
         val missing = 0
-        val compliancePercent = if (jsonResult.isNull("exact_sku_compliance_percent")) null
+        val exactSkuCompliance = if (jsonResult.isNull("exact_sku_compliance_percent")) null
         else jsonResult.getDouble("exact_sku_compliance_percent")
         val familyCompliancePercent = if (jsonResult.isNull("family_compliance_percent")) null
         else jsonResult.getDouble("family_compliance_percent")
@@ -115,10 +115,14 @@ internal object OfflineAnalysis {
             val position = item.getInt("position")
             val alignmentStr = item.optString("alignment", "PLANNED")
             val expectedFamily = if (item.isNull("expected_family")) null else item.getString("expected_family")
+            val expectedArticleNo = if (item.isNull("expected_article_no")) null else item.getLong("expected_article_no")
+            val expectedProductName = item.optString("expected_product_name", expectedFamily ?: "Unassigned")
+            val observedArticleNo = if (item.isNull("observed_article_no")) null else item.getLong("observed_article_no")
+            val observedProductName = item.optString("observed_product_name", "Unresolved")
             val family = if (item.isNull("family")) null else item.getString("family")
-            val candidate = if (item.isNull("candidate")) null else item.getString("candidate")
             val inliers = item.getInt("inliers")
             val verdictStr = item.getString("verdict")
+            val exactSkuVerdict = item.optString("exact_sku_verdict", "EXACT_SKU_MISMATCH")
             val explanation = item.getString("explanation")
 
             val alignmentEnum = if (alignmentStr == "EXTRA_FACING") Alignment.EXTRA else Alignment.PLANNED
@@ -127,10 +131,10 @@ internal object OfflineAnalysis {
                 position = Position(shelf, position),
                 alignment = alignmentEnum,
                 presence = Presence.IDENTIFIED,
-                sku = expectedFamily ?: "Unassigned Family",
+                sku = expectedArticleNo?.toString() ?: expectedFamily ?: "Unassigned",
                 facings = 1,
                 box = null,
-                evidence = "Planned family: ${expectedFamily ?: "Unassigned"}"
+                evidence = "Expected: $expectedProductName (Article #$expectedArticleNo)"
             )
 
             val observedPresence = if (family != null) Presence.IDENTIFIED else Presence.UNKNOWN
@@ -139,14 +143,14 @@ internal object OfflineAnalysis {
                 position = Position(shelf, position),
                 alignment = alignmentEnum,
                 presence = observedPresence,
-                sku = family ?: candidate,
+                sku = observedArticleNo?.toString() ?: family,
                 facings = 1,
                 box = null,
-                evidence = "$explanation (Inliers: $inliers)"
+                evidence = "$observedProductName (Article #$observedArticleNo) — $explanation (Inliers: $inliers)"
             )
 
             val verdict = when (verdictStr) {
-                "FAMILY_MATCH_CANDIDATE" -> Verdict.MATCH
+                "FAMILY_MATCH_CANDIDATE" -> if (exactSkuVerdict == "EXACT_SKU_MATCH") Verdict.MATCH else Verdict.MATCH
                 "EXTRA_FACING" -> Verdict.EXTRA_FACING
                 "FAMILY_MISMATCH_CANDIDATE" -> Verdict.MISMATCH
                 else -> Verdict.UNCERTAIN
@@ -156,21 +160,23 @@ internal object OfflineAnalysis {
         }
 
         val skuSummaries = catalog.map { sku ->
-            SkuFacingSummary(sku.id, sku.name, expectedFacings = 0, observedFacings = 0)
+            val exp = findings.count { it.expected?.sku == sku.articleNo || it.expected?.sku == sku.id }
+            val obs = findings.count { it.observed?.sku == sku.articleNo || it.observed?.sku == sku.id }
+            SkuFacingSummary(sku.id, sku.name, exp, obs)
         }
 
         CvAnalysisResultData(
             status = "ANALYZED",
             alignmentReliable = true,
             needsAlignment = false,
-            reason = "ACH025 family recognition completed. Exact article SKU identity unresolved.",
+            reason = "ACH025 family and exact SKU variant analysis completed successfully.",
             expectedFacings = expectedFacings,
             matches = matches,
             mismatches = mismatches,
             extraFacings = extraFacings,
             uncertain = uncertain,
             missing = missing,
-            compliancePercent = compliancePercent,
+            compliancePercent = exactSkuCompliance,
             familyCompliancePercent = familyCompliancePercent,
             findings = findings,
             skuFacingSummaries = skuSummaries
@@ -304,7 +310,6 @@ internal object OfflineAnalysis {
             findings.add(Finding(expectedSlot, observedSlot, verdict, itemReason))
         }
 
-        // Calculate SKU-level facing summaries dynamically from catalog and findings
         val skuSummaries = catalog.map { sku ->
             val exp = findings.count { it.expected?.sku == sku.id }
             val obs = findings.count { it.observed?.sku == sku.id }
