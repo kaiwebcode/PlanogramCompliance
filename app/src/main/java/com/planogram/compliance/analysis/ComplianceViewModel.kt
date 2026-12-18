@@ -30,13 +30,16 @@ internal enum class Step { APPROVED, CAPTURE, RESULT }
 internal const val MAX_REFERENCES = 8
 
 internal enum class ActiveDataset(val label: String, val description: String) {
+    ACG972("ACG972 Cooking & Olive Oil", "BAKING NEEDS & HL DRY GROCERY (39 SKUs, 6 Shelves)"),
     ACH025("ACH025 Real Retail", "Cereal Display (SIFT + RANSAC Baseline)"),
     AEB905("AEB905 Health & Beauty", "Organic Tea & Honey Display (48 Catalogue SKUs, 6 Shelves)"),
     PG001("PG001 Confectionery", "Confectionery Display (Template Matching Regression Fixture)")
 }
 
 internal data class ComplianceState(
-    val activeDataset: ActiveDataset = ActiveDataset.ACH025,
+    val selectedDisplayId: String? = null,
+    val selectedStore: String? = null,
+    val activeDataset: ActiveDataset = ActiveDataset.ACG972,
     val step: Step = Step.APPROVED,
     val expected: Bitmap? = null,
     val actual: Bitmap? = null,
@@ -63,10 +66,92 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
     private var pendingPhoto: File? = null
 
     init {
-        loadSampleData()
+        // Do not load ACG972 sample by default so selected dynamic displays load correctly from Room.
     }
 
     fun error(message: String) = mutableState.update { it.copy(error = message) }
+
+    fun loadDynamicDisplay(displayId: String, store: String) {
+        android.util.Log.d("ComplianceVM", "loadDynamicDisplay called for DisplayID=$displayId, Store=$store")
+        val database = com.planogram.compliance.data.room.AppDatabase.getDatabase(app)
+        val repository = com.planogram.compliance.data.room.DisplayRepository(database.displayDao(), database.skuDao())
+        work("Loading display $displayId ($store) from Room…", "Could not load display $displayId.") {
+            val displayWithSkus = repository.getDisplayWithSkus(displayId, store)
+            if (displayWithSkus != null) {
+                val display = displayWithSkus.display
+                val skus = displayWithSkus.skus
+                android.util.Log.d("ComplianceVM", "Successfully fetched DisplayID=${display.displayId}, Store=${display.store}, Planogram=${display.planogram}, AfterImage=${display.afterImagePath}, SKU count=${skus.size}")
+
+                val expectedBitmap = withContext(Dispatchers.IO) {
+                    try {
+                        val url = display.planogram
+                        if (!url.isNullOrBlank()) {
+                            android.util.Log.d("ComplianceVM", "Downloading expected planogram image from URL: $url")
+                            val conn = java.net.URL(url).openConnection()
+                            conn.connectTimeout = 15000
+                            conn.readTimeout = 15000
+                            conn.getInputStream().use { stream ->
+                                BitmapFactory.decodeStream(stream)
+                            }
+                        } else null
+                    } catch (e: Exception) {
+                        android.util.Log.e("ComplianceVM", "Failed to download planogram image", e)
+                        null
+                    }
+                }
+
+                val actualBitmap = withContext(Dispatchers.IO) {
+                    try {
+                        val url = display.afterImagePath
+                        if (!url.isNullOrBlank()) {
+                            android.util.Log.d("ComplianceVM", "Downloading actual afterimage photo from URL: $url")
+                            val conn = java.net.URL(url).openConnection()
+                            conn.connectTimeout = 15000
+                            conn.readTimeout = 15000
+                            conn.getInputStream().use { stream ->
+                                BitmapFactory.decodeStream(stream)
+                            }
+                        } else null
+                    } catch (e: Exception) {
+                        android.util.Log.e("ComplianceVM", "Failed to download afterimage photo", e)
+                        null
+                    }
+                }
+
+                val catalogList = skus.map { sku ->
+                    Sku(
+                        id = sku.articleNo ?: sku.sku ?: "SKU-${sku.id}",
+                        name = sku.sku ?: sku.category3 ?: "SKU ${sku.articleNo}",
+                        visualNotes = "Category: ${sku.category3} | ArticleNo: ${sku.articleNo}",
+                        upcCode = null,
+                        articleNo = sku.articleNo,
+                        available = true
+                    )
+                }
+
+                mutableState.update {
+                    it.copy(
+                        selectedDisplayId = displayId,
+                        selectedStore = store,
+                        expected = expectedBitmap,
+                        actual = actualBitmap,
+                        catalog = catalogList,
+                        findings = emptyList(),
+                        skuSummaries = emptyList(),
+                        compliancePercent = null,
+                        familyCompliancePercent = null,
+                        step = Step.APPROVED,
+                        isSample = false,
+                        alignmentReliable = true,
+                        isAligning = false,
+                        error = null
+                    )
+                }
+            } else {
+                android.util.Log.e("ComplianceVM", "Error: Display $displayId ($store) not found in Room database!")
+            }
+        }
+    }
 
     fun selectDataset(dataset: ActiveDataset) {
         if (state.value.busy != null || state.value.activeDataset == dataset) return
@@ -89,6 +174,7 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         work(msg, "Could not load sample assets.") {
             val expectedBitmap = withContext(Dispatchers.IO) {
                 when (dataset) {
+                    ActiveDataset.ACG972 -> OfflineAnalysis.loadAcg972ExpectedBitmap(app)
                     ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ExpectedBitmap(app)
                     ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ExpectedBitmap(app)
                     ActiveDataset.PG001 -> OfflineAnalysis.loadExpectedBitmap(app)
@@ -96,6 +182,7 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
             }
             val actualBitmap = withContext(Dispatchers.IO) {
                 when (dataset) {
+                    ActiveDataset.ACG972 -> OfflineAnalysis.loadAcg972ActualBitmap(app)
                     ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ActualBitmap(app)
                     ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ActualBitmap(app)
                     ActiveDataset.PG001 -> OfflineAnalysis.loadActualBitmap(app)
@@ -103,6 +190,7 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
             }
             val catalog = withContext(Dispatchers.IO) {
                 when (dataset) {
+                    ActiveDataset.ACG972 -> OfflineAnalysis.loadAcg972Catalog(app)
                     ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025Catalog(app)
                     ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905Catalog(app)
                     ActiveDataset.PG001 -> OfflineAnalysis.loadCatalog(app)
@@ -127,6 +215,7 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         work("Restoring sample actual photo…", "Could not restore sample photo.") {
             val actualBitmap = withContext(Dispatchers.IO) {
                 when (dataset) {
+                    ActiveDataset.ACG972 -> OfflineAnalysis.loadAcg972ActualBitmap(app)
                     ActiveDataset.ACH025 -> OfflineAnalysis.loadAch025ActualBitmap(app)
                     ActiveDataset.AEB905 -> OfflineAnalysis.loadAeb905ActualBitmap(app)
                     ActiveDataset.PG001 -> OfflineAnalysis.loadActualBitmap(app)
@@ -313,7 +402,37 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
         val actual = input.actual ?: return
         if (input.catalog.isEmpty()) return
 
+        if (input.selectedDisplayId != null) {
+            work("Running DynamicCvAnalyzer for display ${input.selectedDisplayId}…", "Analysis failed. Try again.") {
+                val database = com.planogram.compliance.data.room.AppDatabase.getDatabase(app)
+                val repository = com.planogram.compliance.data.room.DisplayRepository(database.displayDao(), database.skuDao())
+                val displayWithSkus = repository.getDisplayWithSkus(input.selectedDisplayId, input.selectedStore ?: "S507")
+
+                if (displayWithSkus != null) {
+                    val result = OfflineAnalysis.analyzeDynamic(app, displayWithSkus, expected, actual, input.catalog, corners) { status ->
+                        mutableState.update { it.copy(busy = status) }
+                    }
+
+                    mutableState.update {
+                        it.copy(
+                            step = Step.RESULT,
+                            isAligning = false,
+                            findings = result.findings,
+                            skuSummaries = result.skuFacingSummaries,
+                            alignmentReliable = result.alignmentReliable,
+                            compliancePercent = result.compliancePercent,
+                            familyCompliancePercent = result.familyCompliancePercent,
+                            extraFacings = result.extraFacings,
+                            insufficientReason = result.reason
+                        )
+                    }
+                }
+            }
+            return
+        }
+
         val msg = when (input.activeDataset) {
+            ActiveDataset.ACG972 -> "Running OpenCV SIFT & homography analysis for ACG972…"
             ActiveDataset.ACH025 -> "Running OpenCV SIFT feature matching & RANSAC verification…"
             ActiveDataset.AEB905 -> "Running OpenCV SIFT & homography analysis for AEB905…"
             ActiveDataset.PG001 -> "Running OpenCV template matching analysis…"
@@ -321,6 +440,9 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
 
         work(msg, "Analysis failed. Try again.") {
             val result = when (input.activeDataset) {
+                ActiveDataset.ACG972 -> OfflineAnalysis.analyzeAcg972(
+                    app, expected, actual, input.catalog, corners, input.isSample
+                ) { status -> mutableState.update { it.copy(busy = status) } }
                 ActiveDataset.ACH025 -> OfflineAnalysis.analyzeAch025(
                     app, expected, actual, input.catalog, corners, input.isSample
                 ) { status -> mutableState.update { it.copy(busy = status) } }

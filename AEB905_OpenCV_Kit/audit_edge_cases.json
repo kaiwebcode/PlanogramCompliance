@@ -1,0 +1,79 @@
+[
+  {
+    "test": "Blank Image",
+    "result": {
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Empty / Blank Region",
+      "confidence": 0.0,
+      "explanation": "Blank or empty image region detected."
+    }
+  },
+  {
+    "test": "Unrelated Display",
+    "result": {
+      "family_verdict": "FAMILY_MATCH",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "observed_article_no": "345629",
+      "observed_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "confidence": 75.0,
+      "explanation": "Product verified on shelf."
+    }
+  },
+  {
+    "test": "Same-family Substitution",
+    "result": {
+      "family_verdict": "FAMILY_MATCH",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "observed_article_no": "345633",
+      "observed_product_name": "HL YOGI TEA FEEL PURE 30.6G",
+      "confidence": 60.59,
+      "explanation": "Substitution detected via OCR (Feel Pu)."
+    }
+  },
+  {
+    "test": "Swapped Products",
+    "result": {
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 35.0,
+      "explanation": "Uncertain recognition due to blurry or low-confidence text."
+    }
+  },
+  {
+    "test": "Removed Product",
+    "result": {
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Empty / Blank Region",
+      "confidence": 0.0,
+      "explanation": "Blank or empty image region detected."
+    }
+  },
+  {
+    "test": "Additional Product",
+    "result": {
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 35.0,
+      "explanation": "Uncertain recognition due to blurry or low-confidence text."
+    }
+  },
+  {
+    "test": "Blurred Product Labels",
+    "result": {
+      "family_verdict": "FAMILY_MATCH",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "observed_article_no": "345629",
+      "observed_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "confidence": 75.0,
+      "explanation": "Product verified on shelf."
+    }
+  }
+]

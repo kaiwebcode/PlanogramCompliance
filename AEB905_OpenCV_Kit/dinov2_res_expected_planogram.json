@@ -1,0 +1,1576 @@
+{
+  "display_name": "Expected Planogram",
+  "matches": 51,
+  "mismatches": 35,
+  "uncertain": 6,
+  "exact_sku_compliance": 55.43,
+  "family_compliance": 66.3,
+  "recognition_accuracy": 59.3,
+  "identification_coverage": 93.48,
+  "findings": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "expected_article_no": "321557",
+      "expected_product_name": "Sweet n Low poon for Spoon 12/40g",
+      "observed_article_no": "321557",
+      "observed_product_name": "SWEET N LOW POON FOR SPOON 12/40G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "321557",
+        "345629",
+        "424223"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['321557', '345629', '424223']"
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "expected_article_no": "353925",
+      "expected_product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "observed_article_no": "353925",
+      "observed_product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "353925",
+        "345633",
+        "345630"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['353925', '345633', '345630']"
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "expected_article_no": "291475",
+      "expected_product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "observed_article_no": "291475",
+      "observed_product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "291475",
+        "391552",
+        "391384"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['291475', '391552', '391384']"
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "expected_article_no": "391552",
+      "expected_product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "observed_article_no": "391552",
+      "observed_product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "391552",
+        "310555",
+        "291475"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['391552', '310555', '291475']"
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "expected_article_no": "310555",
+      "expected_product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "observed_article_no": "310555",
+      "observed_product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "310555",
+        "298475",
+        "391552"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['310555', '298475', '391552']"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "expected_article_no": "298475",
+      "expected_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+      "observed_article_no": "298475",
+      "observed_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "298475",
+        "310555",
+        "391552"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['298475', '310555', '391552']"
+    },
+    {
+      "shelf": 1,
+      "position": 7,
+      "expected_article_no": "345629",
+      "expected_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "observed_article_no": "345629",
+      "observed_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345629",
+        "345635",
+        "321557"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345629', '345635', '321557']"
+    },
+    {
+      "shelf": 1,
+      "position": 8,
+      "expected_article_no": "353925",
+      "expected_product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "observed_article_no": "345629",
+      "observed_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 56.51,
+      "top_candidates": [
+        "345629",
+        "321557",
+        "345635"
+      ],
+      "reason": "Substitution detected: Observed Article #345629 (sim=0.57)"
+    },
+    {
+      "shelf": 1,
+      "position": 9,
+      "expected_article_no": "291475",
+      "expected_product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "observed_article_no": "321557",
+      "observed_product_name": "SWEET N LOW POON FOR SPOON 12/40G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 61.71,
+      "top_candidates": [
+        "321557",
+        "345629",
+        "391552"
+      ],
+      "reason": "Substitution detected: Observed Article #321557 (sim=0.62)"
+    },
+    {
+      "shelf": 1,
+      "position": 10,
+      "expected_article_no": "391552",
+      "expected_product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "observed_article_no": "321557",
+      "observed_product_name": "SWEET N LOW POON FOR SPOON 12/40G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 63.99,
+      "top_candidates": [
+        "321557",
+        "345629",
+        "391552"
+      ],
+      "reason": "Substitution detected: Observed Article #321557 (sim=0.64)"
+    },
+    {
+      "shelf": 1,
+      "position": 11,
+      "expected_article_no": "310555",
+      "expected_product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 48.9,
+      "top_candidates": [
+        "345628",
+        "345629",
+        "391385"
+      ],
+      "reason": "Low confidence (48.9%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 1,
+      "position": 12,
+      "expected_article_no": "298475",
+      "expected_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 47.64,
+      "top_candidates": [
+        "391385",
+        "376484",
+        "381347"
+      ],
+      "reason": "Low confidence (47.64%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 1,
+      "position": 13,
+      "expected_article_no": "345629",
+      "expected_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 58.41,
+      "top_candidates": [
+        "376484",
+        "391385",
+        "345632"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.58)"
+    },
+    {
+      "shelf": 1,
+      "position": 14,
+      "expected_article_no": "353925",
+      "expected_product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "observed_article_no": "391385",
+      "observed_product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 52.87,
+      "top_candidates": [
+        "391385",
+        "345632",
+        "376484"
+      ],
+      "reason": "Substitution detected: Observed Article #391385 (sim=0.53)"
+    },
+    {
+      "shelf": 1,
+      "position": 15,
+      "expected_article_no": "291475",
+      "expected_product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 49.72,
+      "top_candidates": [
+        "391385",
+        "376484",
+        "345632"
+      ],
+      "reason": "Low confidence (49.72%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 1,
+      "position": 16,
+      "expected_article_no": "391552",
+      "expected_product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 53.91,
+      "top_candidates": [
+        "380835",
+        "321557",
+        "345635"
+      ],
+      "reason": "Substitution detected: Observed Article #380835 (sim=0.54)"
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "expected_article_no": "375007",
+      "expected_product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "observed_article_no": "375007",
+      "observed_product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "375007",
+        "376477",
+        "345630"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['375007', '376477', '345630']"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "expected_article_no": "413957",
+      "expected_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "observed_article_no": "413957",
+      "observed_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "413957",
+        "380835",
+        "345636"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['413957', '380835', '345636']"
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "expected_article_no": "345636",
+      "expected_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "observed_article_no": "345636",
+      "observed_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345636",
+        "391387",
+        "345546"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345636', '391387', '345546']"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "expected_article_no": "391387",
+      "expected_product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "observed_article_no": "391387",
+      "observed_product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "391387",
+        "345546",
+        "390545"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['391387', '345546', '390545']"
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "expected_article_no": "345546",
+      "expected_product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "observed_article_no": "345546",
+      "observed_product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345546",
+        "391387",
+        "390545"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345546', '391387', '390545']"
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "expected_article_no": "375007",
+      "expected_product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "observed_article_no": "391387",
+      "observed_product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 87.53,
+      "top_candidates": [
+        "391387",
+        "345546",
+        "424223"
+      ],
+      "reason": "Substitution detected: Observed Article #391387 (sim=0.88)"
+    },
+    {
+      "shelf": 2,
+      "position": 7,
+      "expected_article_no": "413957",
+      "expected_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "observed_article_no": "345635",
+      "observed_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 64.64,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "391387"
+      ],
+      "reason": "Substitution detected: Observed Article #345635 (sim=0.65)"
+    },
+    {
+      "shelf": 2,
+      "position": 8,
+      "expected_article_no": "345636",
+      "expected_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 48.51,
+      "top_candidates": [
+        "345635",
+        "391552",
+        "380835"
+      ],
+      "reason": "Low confidence (48.51%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 2,
+      "position": 9,
+      "expected_article_no": "391387",
+      "expected_product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 44.89,
+      "top_candidates": [
+        "345635",
+        "391552",
+        "380835"
+      ],
+      "reason": "Low confidence (44.89%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 2,
+      "position": 10,
+      "expected_article_no": "345546",
+      "expected_product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "observed_article_no": "345632",
+      "observed_product_name": "HL YOGITEA BEDTIME 30.6G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 54.8,
+      "top_candidates": [
+        "345632",
+        "345628",
+        "376484"
+      ],
+      "reason": "Substitution detected: Observed Article #345632 (sim=0.55)"
+    },
+    {
+      "shelf": 2,
+      "position": 11,
+      "expected_article_no": "375007",
+      "expected_product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 53.27,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.53)"
+    },
+    {
+      "shelf": 2,
+      "position": 12,
+      "expected_article_no": "413957",
+      "expected_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 50.41,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.50)"
+    },
+    {
+      "shelf": 2,
+      "position": 13,
+      "expected_article_no": "345636",
+      "expected_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 54.93,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.55)"
+    },
+    {
+      "shelf": 2,
+      "position": 14,
+      "expected_article_no": "391387",
+      "expected_product_name": "HL CSPRING ORG MATCHA SENCHA TRADITIONAL GREEN TEA",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 56.1,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.56)"
+    },
+    {
+      "shelf": 2,
+      "position": 15,
+      "expected_article_no": "345546",
+      "expected_product_name": "HL NATURELAND MOUNTAIN BEE POLLEN 6/200G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 55.44,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.55)"
+    },
+    {
+      "shelf": 2,
+      "position": 16,
+      "expected_article_no": "375007",
+      "expected_product_name": "HL O ORGANICS SYRUP RAW BLUE AGAVE 480ML",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "confidence": 49.89,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Low confidence (49.89%): DINOv2 similarity below threshold."
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "expected_article_no": "345630",
+      "expected_product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "observed_article_no": "345630",
+      "observed_product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345630",
+        "391384",
+        "345633"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345630', '391384', '345633']"
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "expected_article_no": "391384",
+      "expected_product_name": "HL CSPRING ORG MATCHA GINGER TEA 4/36G",
+      "observed_article_no": "391384",
+      "observed_product_name": "HL CSPRING ORG MATCHA GINGER TEA 4/36G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "391384",
+        "345630",
+        "324670"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['391384', '345630', '324670']"
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "expected_article_no": "345634",
+      "expected_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "observed_article_no": "345634",
+      "observed_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345634",
+        "324670",
+        "345633"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345634', '324670', '345633']"
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "expected_article_no": "324670",
+      "expected_product_name": "HL NATURELAND SPRING FLOWER HONEY 500G",
+      "observed_article_no": "324670",
+      "observed_product_name": "HL NATURELAND SPRING FLOWER HONEY 500G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "324670",
+        "345634",
+        "345633"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['324670', '345634', '345633']"
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "expected_article_no": "424225",
+      "expected_product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "observed_article_no": "424225",
+      "observed_product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "424225",
+        "327655",
+        "345633"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['424225', '327655', '345633']"
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "expected_article_no": "327655",
+      "expected_product_name": "HL ORGANIC LARDER ORGANIC HONEY FOREST 350G",
+      "observed_article_no": "327655",
+      "observed_product_name": "HL ORGANIC LARDER ORGANIC HONEY FOREST 350G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "327655",
+        "424225",
+        "345633"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['327655', '424225', '345633']"
+    },
+    {
+      "shelf": 3,
+      "position": 7,
+      "expected_article_no": "345633",
+      "expected_product_name": "HL YOGI TEA FEEL PURE 30.6G",
+      "observed_article_no": "345633",
+      "observed_product_name": "HL YOGI TEA FEEL PURE 30.6G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345633",
+        "365681",
+        "324670"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345633', '365681', '324670']"
+    },
+    {
+      "shelf": 3,
+      "position": 8,
+      "expected_article_no": "365681",
+      "expected_product_name": "Nescafe Gold Organic 100g",
+      "observed_article_no": "365681",
+      "observed_product_name": "NESCAFE GOLD ORGANIC 100G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "365681",
+        "345633",
+        "324670"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['365681', '345633', '324670']"
+    },
+    {
+      "shelf": 3,
+      "position": 9,
+      "expected_article_no": "345628",
+      "expected_product_name": "HL YOGITEA CLASSIC 6/EA",
+      "observed_article_no": "345628",
+      "observed_product_name": "HL YOGITEA CLASSIC 6/EA",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345628",
+        "376484",
+        "381347"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345628', '376484', '381347']"
+    },
+    {
+      "shelf": 3,
+      "position": 10,
+      "expected_article_no": "321557",
+      "expected_product_name": "Sweet n Low poon for Spoon 12/40g",
+      "observed_article_no": "345628",
+      "observed_product_name": "HL YOGITEA CLASSIC 6/EA",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 89.56,
+      "top_candidates": [
+        "345628",
+        "376484",
+        "381347"
+      ],
+      "reason": "Substitution detected: Observed Article #345628 (sim=0.90)"
+    },
+    {
+      "shelf": 3,
+      "position": 11,
+      "expected_article_no": "345632",
+      "expected_product_name": "HL YOGITEA BEDTIME 30.6G",
+      "observed_article_no": "345632",
+      "observed_product_name": "HL YOGITEA BEDTIME 30.6G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345632",
+        "345628",
+        "391385"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345632', '345628', '391385']"
+    },
+    {
+      "shelf": 3,
+      "position": 12,
+      "expected_article_no": "345630",
+      "expected_product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 77.48,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.77)"
+    },
+    {
+      "shelf": 3,
+      "position": 13,
+      "expected_article_no": "391384",
+      "expected_product_name": "HL CSPRING ORG MATCHA GINGER TEA 4/36G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 80.83,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.81)"
+    },
+    {
+      "shelf": 3,
+      "position": 14,
+      "expected_article_no": "345634",
+      "expected_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 80.11,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "345628"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.80)"
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "expected_article_no": "424226",
+      "expected_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+      "observed_article_no": "424226",
+      "observed_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "424226",
+        "391386",
+        "424224"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['424226', '391386', '424224']"
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "expected_article_no": "391386",
+      "expected_product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "observed_article_no": "391386",
+      "observed_product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "391386",
+        "424226",
+        "345631"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['391386', '424226', '345631']"
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "expected_article_no": "345631",
+      "expected_product_name": "HL YOGITEA RELAX 6/EA",
+      "observed_article_no": "345631",
+      "observed_product_name": "HL YOGITEA RELAX 6/EA",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "345631",
+        "412421",
+        "424223"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['345631', '412421', '424223']"
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "expected_article_no": "412421",
+      "expected_product_name": "HL WATANIA ACACIA HONEY 250G",
+      "observed_article_no": "412421",
+      "observed_product_name": "HL WATANIA ACACIA HONEY 250G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "412421",
+        "345631",
+        "390545"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['412421', '345631', '390545']"
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "expected_article_no": "424223",
+      "expected_product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "observed_article_no": "424223",
+      "observed_product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "424223",
+        "390545",
+        "412421"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['424223', '390545', '412421']"
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "expected_article_no": "390545",
+      "expected_product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+      "observed_article_no": "390545",
+      "observed_product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "390545",
+        "424223",
+        "324671"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['390545', '424223', '324671']"
+    },
+    {
+      "shelf": 4,
+      "position": 7,
+      "expected_article_no": "324671",
+      "expected_product_name": "HL NATURELAND FOREST HNY 6/500G",
+      "observed_article_no": "324671",
+      "observed_product_name": "HL NATURELAND FOREST HNY 6/500G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "324671",
+        "390545",
+        "424224"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['324671', '390545', '424224']"
+    },
+    {
+      "shelf": 4,
+      "position": 8,
+      "expected_article_no": "424224",
+      "expected_product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "observed_article_no": "424224",
+      "observed_product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "424224",
+        "324671",
+        "345631"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['424224', '324671', '345631']"
+    },
+    {
+      "shelf": 4,
+      "position": 9,
+      "expected_article_no": "424226",
+      "expected_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+      "observed_article_no": "424224",
+      "observed_product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 86.15,
+      "top_candidates": [
+        "424224",
+        "324671",
+        "345631"
+      ],
+      "reason": "Substitution detected: Observed Article #424224 (sim=0.86)"
+    },
+    {
+      "shelf": 4,
+      "position": 10,
+      "expected_article_no": "391386",
+      "expected_product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "observed_article_no": "345629",
+      "observed_product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 59.76,
+      "top_candidates": [
+        "345629",
+        "321557",
+        "345635"
+      ],
+      "reason": "Substitution detected: Observed Article #345629 (sim=0.60)"
+    },
+    {
+      "shelf": 4,
+      "position": 11,
+      "expected_article_no": "345631",
+      "expected_product_name": "HL YOGITEA RELAX 6/EA",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 55.3,
+      "top_candidates": [
+        "380835",
+        "345629",
+        "345635"
+      ],
+      "reason": "Substitution detected: Observed Article #380835 (sim=0.55)"
+    },
+    {
+      "shelf": 4,
+      "position": 12,
+      "expected_article_no": "412421",
+      "expected_product_name": "HL WATANIA ACACIA HONEY 250G",
+      "observed_article_no": "412423",
+      "observed_product_name": "HL WATANIAFLOWER HONEY 250G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 67.63,
+      "top_candidates": [
+        "412423",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #412423 (sim=0.68)"
+    },
+    {
+      "shelf": 4,
+      "position": 13,
+      "expected_article_no": "424223",
+      "expected_product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 84.96,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.85)"
+    },
+    {
+      "shelf": 4,
+      "position": 14,
+      "expected_article_no": "390545",
+      "expected_product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 86.05,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.86)"
+    },
+    {
+      "shelf": 4,
+      "position": 15,
+      "expected_article_no": "324671",
+      "expected_product_name": "HL NATURELAND FOREST HNY 6/500G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 85.4,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.85)"
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "expected_article_no": "394573",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "observed_article_no": "394573",
+      "observed_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "394573",
+        "380835",
+        "345635"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['394573', '380835', '345635']"
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "expected_article_no": "380835",
+      "expected_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "380835",
+        "345635",
+        "394573"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['380835', '345635', '394573']"
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "expected_article_no": "345635",
+      "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "observed_article_no": "345635",
+      "observed_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 120.0,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "391552"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.20, Top3=['345635', '380835', '391552']"
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "expected_article_no": "394573",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "observed_article_no": "345635",
+      "observed_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 81.83,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "394573"
+      ],
+      "reason": "Substitution detected: Observed Article #345635 (sim=0.82)"
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "expected_article_no": "380835",
+      "expected_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 80.22,
+      "top_candidates": [
+        "380835",
+        "394573",
+        "345635"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=0.80, Top3=['380835', '394573', '345635']"
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "expected_article_no": "345635",
+      "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 92.43,
+      "top_candidates": [
+        "345635",
+        "391552",
+        "380835"
+      ],
+      "reason": "Substitution detected: Observed Article #380835 (sim=0.92)"
+    },
+    {
+      "shelf": 5,
+      "position": 7,
+      "expected_article_no": "394573",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 97.51,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "391552"
+      ],
+      "reason": "Substitution detected: Observed Article #380835 (sim=0.98)"
+    },
+    {
+      "shelf": 5,
+      "position": 8,
+      "expected_article_no": "380835",
+      "expected_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 88.25,
+      "top_candidates": [
+        "380835",
+        "345635",
+        "345546"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=0.88, Top3=['380835', '345635', '345546']"
+    },
+    {
+      "shelf": 5,
+      "position": 9,
+      "expected_article_no": "345635",
+      "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 89.69,
+      "top_candidates": [
+        "380835",
+        "345635",
+        "394573"
+      ],
+      "reason": "Substitution detected: Observed Article #380835 (sim=0.90)"
+    },
+    {
+      "shelf": 5,
+      "position": 10,
+      "expected_article_no": "394573",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "observed_article_no": "345635",
+      "observed_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 82.83,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "394573"
+      ],
+      "reason": "Substitution detected: Observed Article #345635 (sim=0.83)"
+    },
+    {
+      "shelf": 5,
+      "position": 11,
+      "expected_article_no": "380835",
+      "expected_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "observed_article_no": "380835",
+      "observed_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 80.19,
+      "top_candidates": [
+        "345635",
+        "380835",
+        "345634"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=0.80, Top3=['345635', '380835', '345634']"
+    },
+    {
+      "shelf": 5,
+      "position": 12,
+      "expected_article_no": "345635",
+      "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "observed_article_no": "391385",
+      "observed_product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 66.26,
+      "top_candidates": [
+        "391385",
+        "345628",
+        "376484"
+      ],
+      "reason": "Substitution detected: Observed Article #391385 (sim=0.66)"
+    },
+    {
+      "shelf": 5,
+      "position": 13,
+      "expected_article_no": "394573",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 67.06,
+      "top_candidates": [
+        "376484",
+        "391385",
+        "381347"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.67)"
+    },
+    {
+      "shelf": 5,
+      "position": 14,
+      "expected_article_no": "380835",
+      "expected_product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 68.23,
+      "top_candidates": [
+        "376484",
+        "391385",
+        "381347"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.68)"
+    },
+    {
+      "shelf": 5,
+      "position": 15,
+      "expected_article_no": "345635",
+      "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 64.51,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Substitution detected: Observed Article #376484 (sim=0.65)"
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "expected_article_no": "376477",
+      "expected_product_name": "HL NATURELAND  VEGAN LABNEH 180G",
+      "observed_article_no": "376477",
+      "observed_product_name": "HL NATURELAND  VEGAN LABNEH 180G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "376477",
+        "371553",
+        "424222"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['376477', '371553', '424222']"
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "expected_article_no": "371553",
+      "expected_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+      "observed_article_no": "371553",
+      "observed_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "371553",
+        "424222",
+        "375006"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['371553', '424222', '375006']"
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "expected_article_no": "424222",
+      "expected_product_name": "HL O ORAGAIC CINNAMON SPICE HERBAL TEA 1.34OZ",
+      "observed_article_no": "424222",
+      "observed_product_name": "HL O ORAGAIC CINNAMON SPICE HERBAL TEA 1.34OZ",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "424222",
+        "371553",
+        "375006"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['424222', '371553', '375006']"
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "expected_article_no": "404211",
+      "expected_product_name": "HL JODAIN POLYFLOR NATURAL HONEY 12/400G",
+      "observed_article_no": "404211",
+      "observed_product_name": "HL JODAIN POLYFLOR NATURAL HONEY 12/400G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "404211",
+        "375006",
+        "424222"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['404211', '375006', '424222']"
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "expected_article_no": "375006",
+      "expected_product_name": "HL O ORGANICS SYRUP BLUE AGAVE 480ML",
+      "observed_article_no": "375006",
+      "observed_product_name": "HL O ORGANICS SYRUP BLUE AGAVE 480ML",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "375006",
+        "404211",
+        "424222"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['375006', '404211', '424222']"
+    },
+    {
+      "shelf": 6,
+      "position": 6,
+      "expected_article_no": "291638",
+      "expected_product_name": "HL O ORGANIC D/AMBER PURE MAPLE 12/8Z",
+      "observed_article_no": "291638",
+      "observed_product_name": "HL O ORGANIC D/AMBER PURE MAPLE 12/8Z",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "291638",
+        "371002",
+        "385812"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['291638', '371002', '385812']"
+    },
+    {
+      "shelf": 6,
+      "position": 7,
+      "expected_article_no": "371002",
+      "expected_product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+      "observed_article_no": "371002",
+      "observed_product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "371002",
+        "385812",
+        "333659"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['371002', '385812', '333659']"
+    },
+    {
+      "shelf": 6,
+      "position": 8,
+      "expected_article_no": "390546",
+      "expected_product_name": "CLIPPER ORGANIC NIGHTY NIGHT TEA BAG 50G",
+      "observed_article_no": "390546",
+      "observed_product_name": "CLIPPER ORGANIC NIGHTY NIGHT TEA BAG 50G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "390546",
+        "371002",
+        "420415"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['390546', '371002', '420415']"
+    },
+    {
+      "shelf": 6,
+      "position": 9,
+      "expected_article_no": "333659",
+      "expected_product_name": "HL NATURELAND BARLEY COFFEE 9/100G",
+      "observed_article_no": "333659",
+      "observed_product_name": "HL NATURELAND BARLEY COFFEE 9/100G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "333659",
+        "371002",
+        "385812"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['333659', '371002', '385812']"
+    },
+    {
+      "shelf": 6,
+      "position": 10,
+      "expected_article_no": "420415",
+      "expected_product_name": "HL PUKKA EARL GREY ORGANIC HERBAL TEA 40G",
+      "observed_article_no": "420415",
+      "observed_product_name": "HL PUKKA EARL GREY ORGANIC HERBAL TEA 40G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "420415",
+        "390546",
+        "333659"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['420415', '390546', '333659']"
+    },
+    {
+      "shelf": 6,
+      "position": 11,
+      "expected_article_no": "385812",
+      "expected_product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+      "observed_article_no": "385812",
+      "observed_product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "385812",
+        "371002",
+        "333659"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['385812', '371002', '333659']"
+    },
+    {
+      "shelf": 6,
+      "position": 12,
+      "expected_article_no": "412423",
+      "expected_product_name": "HL WATANIAFLOWER HONEY 250G",
+      "observed_article_no": "412423",
+      "observed_product_name": "HL WATANIAFLOWER HONEY 250G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "412423",
+        "391385",
+        "381347"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['412423', '391385', '381347']"
+    },
+    {
+      "shelf": 6,
+      "position": 13,
+      "expected_article_no": "376484",
+      "expected_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "observed_article_no": "376484",
+      "observed_product_name": "HL NATURELAND ORGANIC RAW HONEY WITH COMB 350G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "376484",
+        "381347",
+        "391385"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['376484', '381347', '391385']"
+    },
+    {
+      "shelf": 6,
+      "position": 14,
+      "expected_article_no": "381347",
+      "expected_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+      "observed_article_no": "381347",
+      "observed_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "381347",
+        "376484",
+        "391385"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['381347', '376484', '391385']"
+    },
+    {
+      "shelf": 6,
+      "position": 15,
+      "expected_article_no": "391385",
+      "expected_product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "observed_article_no": "391385",
+      "observed_product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "exact_sku_verdict": "EXACT_SKU_MATCH",
+      "family_verdict": "FAMILY_MATCH",
+      "confidence": 100.0,
+      "top_candidates": [
+        "391385",
+        "381347",
+        "376484"
+      ],
+      "reason": "Confirmed match: DINOv2 sim=1.00, Top3=['391385', '381347', '376484']"
+    },
+    {
+      "shelf": 6,
+      "position": 16,
+      "expected_article_no": "376477",
+      "expected_product_name": "HL NATURELAND  VEGAN LABNEH 180G",
+      "observed_article_no": "391385",
+      "observed_product_name": "HL CSPRING ORG MATCHA THREE MINT",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "family_verdict": "FAMILY_MISMATCH",
+      "confidence": 84.82,
+      "top_candidates": [
+        "391385",
+        "412423",
+        "381347"
+      ],
+      "reason": "Substitution detected: Observed Article #391385 (sim=0.85)"
+    }
+  ]
+}

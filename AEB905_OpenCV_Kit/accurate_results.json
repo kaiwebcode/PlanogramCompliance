@@ -1,0 +1,558 @@
+{
+  "display_id": "AEB905",
+  "expected_facings": 96,
+  "actual_detected_facings": 96,
+  "-1": 1,
+  "exact_sku_matches": 1,
+  "mismatches": 6,
+  "uncertain": 89,
+  "extra_facings": 0,
+  "missing_facings": 0,
+  "family_matches": 7,
+  "family_compliance_percent": 7.29,
+  "exact_sku_compliance_percent": 1.04,
+  "expected_facings_list": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.0,
+        0.0,
+        0.06237424547283702,
+        0.166156202143951
+      ],
+      "article_no": "321557",
+      "product_name": "Sweet n Low poon for Spoon 12/40g",
+      "ocr_text": "SWEEWOY"
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.0,
+        0.12474849094567404,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "PACKETS"
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.0,
+        0.18712273641851107,
+        0.166156202143951
+      ],
+      "article_no": "291475",
+      "product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "ocr_text": "SPLENDA PERU"
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.0,
+        0.24949698189134809,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "IAN HAMAO"
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.0,
+        0.3118712273641851,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "NIT RAKK LONTS"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.0,
+        0.37424547283702214,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "ORGALLLS FRENCHRONSE"
+    },
+    {
+      "shelf": 1,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.0,
+        0.43661971830985913,
+        0.166156202143951
+      ],
+      "article_no": "385812",
+      "product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+      "ocr_text": "COFEE FON"
+    },
+    {
+      "shelf": 1,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.0,
+        0.49899396378269617,
+        0.166156202143951
+      ],
+      "article_no": "365681",
+      "product_name": "Nescafe Gold Organic 100g",
+      "ocr_text": "NESCAFE GOLD"
+    },
+    {
+      "shelf": 1,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.0,
+        0.5613682092555332,
+        0.166156202143951
+      ],
+      "article_no": "310555",
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "ocr_text": "NATUR OCOFFEE"
+    },
+    {
+      "shelf": 1,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.0,
+        0.6237424547283702,
+        0.166156202143951
+      ],
+      "article_no": "310555",
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "ocr_text": "ATUR PEEN BIOCOFFEE"
+    },
+    {
+      "shelf": 1,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.0,
+        0.6861167002012073,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.0,
+        0.7484909456740443,
+        0.166156202143951
+      ],
+      "article_no": "404211",
+      "product_name": "HL JODAIN POLYFLOR NATURAL HONEY 12/400G",
+      "ocr_text": "JODAIN"
+    },
+    {
+      "shelf": 1,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.0,
+        0.8108651911468813,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.0,
+        0.8732394366197183,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.0,
+        0.9356136820925554,
+        0.166156202143951
+      ],
+      "article_no": "424223",
+      "product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "ocr_text": "ORGANIC RONHT"
+    },
+    {
+      "shelf": 1,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.0,
+        0.9979879275653923,
+        0.166156202143951
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "box": [
+        0.0,
+        0.166156202143951,
+        0.06237424547283702,
+        0.332312404287902
+      ],
+      "article_no": "345634",
+      "product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "ocr_text": "LEMON GNGR"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.166156202143951,
+        0.12474849094567404,
+        0.332312404287902
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.166156202143951,
+        0.18712273641851107,
+        0.332312404287902
+      ],
+      "article_no": "424225",
+      "product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "ocr_text": "DISEST"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.166156202143951,
+        0.24949698189134809,
+        0.332312404287902
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    }
+  ],
+  "actual_facings_list": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.0,
+        0.0,
+        0.0625,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.0625,
+        0.0,
+        0.125,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "box": [
+        0.125,
+        0.0,
+        0.1875,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "box": [
+        0.1875,
+        0.0,
+        0.25,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "box": [
+        0.25,
+        0.0,
+        0.3125,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "FARATIE DERUVIAN CNANENAN"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "box": [
+        0.3125,
+        0.0,
+        0.375,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "REN"
+    },
+    {
+      "shelf": 1,
+      "position": 7,
+      "box": [
+        0.375,
+        0.0,
+        0.4375,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "CHROAOT"
+    },
+    {
+      "shelf": 1,
+      "position": 8,
+      "box": [
+        0.4375,
+        0.0,
+        0.5,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 32.33,
+      "ocr_text": "INSTAN"
+    },
+    {
+      "shelf": 1,
+      "position": 9,
+      "box": [
+        0.5,
+        0.0,
+        0.5625,
+        0.16666666666666666
+      ],
+      "article_no": "310555",
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "confidence": 38.38,
+      "ocr_text": "BIOCOFFEE"
+    },
+    {
+      "shelf": 1,
+      "position": 10,
+      "box": [
+        0.5625,
+        0.0,
+        0.625,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 11,
+      "box": [
+        0.625,
+        0.0,
+        0.6875,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "NESO ORGA"
+    },
+    {
+      "shelf": 1,
+      "position": 12,
+      "box": [
+        0.6875,
+        0.0,
+        0.75,
+        0.16666666666666666
+      ],
+      "article_no": "412423",
+      "product_name": "HL WATANIAFLOWER HONEY 250G",
+      "confidence": 38.33,
+      "ocr_text": "ORGANIO AFE HONZY"
+    },
+    {
+      "shelf": 1,
+      "position": 13,
+      "box": [
+        0.75,
+        0.0,
+        0.8125,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 23.65,
+      "ocr_text": "ORGAN"
+    },
+    {
+      "shelf": 1,
+      "position": 14,
+      "box": [
+        0.8125,
+        0.0,
+        0.875,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 15,
+      "box": [
+        0.875,
+        0.0,
+        0.9375,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 16,
+      "box": [
+        0.9375,
+        0.0,
+        1.0,
+        0.16666666666666666
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "MURS"
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "box": [
+        0.0,
+        0.16666666666666666,
+        0.0625,
+        0.3333333333333333
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "ERPRICE"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "box": [
+        0.0625,
+        0.16666666666666666,
+        0.125,
+        0.3333333333333333
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "JIA HEN"
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.125,
+        0.16666666666666666,
+        0.1875,
+        0.3333333333333333
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 0.0,
+      "ocr_text": "SEPY"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.1875,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333
+      ],
+      "article_no": null,
+      "product_name": null,
+      "confidence": 27.69,
+      "ocr_text": "ETRATLY ORGAN ROOIP"
+    }
+  ]
+}

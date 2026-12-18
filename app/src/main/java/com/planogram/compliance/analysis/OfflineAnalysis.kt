@@ -5,6 +5,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.util.Log
 import com.planogram.compliance.cv.Ach025CvAnalyzer
+import com.planogram.compliance.cv.Acg972CvAnalyzer
 import com.planogram.compliance.cv.Aeb905CvAnalyzer
 import com.planogram.compliance.cv.Pg001TemplateAnalyzer
 import kotlinx.coroutines.Dispatchers
@@ -171,6 +172,158 @@ internal object OfflineAnalysis {
             alignmentReliable = true,
             needsAlignment = false,
             reason = "ACH025 family and exact SKU variant analysis completed successfully.",
+            expectedFacings = expectedFacings,
+            matches = matches,
+            mismatches = mismatches,
+            extraFacings = extraFacings,
+            uncertain = uncertain,
+            missing = missing,
+            compliancePercent = exactSkuCompliance,
+            familyCompliancePercent = familyCompliancePercent,
+            findings = findings,
+            skuFacingSummaries = skuSummaries
+        )
+    }
+
+    fun loadAcg972Catalog(context: Context): List<Sku> {
+        return try {
+            val raw = context.assets.open("acg972/sku_metadata.json").use { it.bufferedReader().readText() }
+            val array = JSONArray(raw)
+            val list = mutableListOf<Sku>()
+            for (i in 0 until array.length()) {
+                val item = array.getJSONObject(i)
+                val articleNo = item.optLong("ArticleID", -1L)
+                val product = item.getString("ProductName")
+                val upcCodeStr = if (!item.isNull("UpcCode")) item.get("UpcCode").toString() else null
+                val available = item.optInt("Active", 0)
+                val displayId = item.optString("DisplayID", "ACG972")
+
+                val skuId = if (articleNo > 0) articleNo.toString() else "SKU-${i + 1}"
+                val notes = "ArticleNo: $articleNo | UPC: ${upcCodeStr ?: "N/A"} | Available: $available | DisplayID: $displayId"
+                list.add(
+                    Sku(
+                        id = skuId,
+                        name = product,
+                        visualNotes = notes,
+                        upcCode = upcCodeStr,
+                        articleNo = if (articleNo > 0) articleNo.toString() else null,
+                        available = available == 1
+                    )
+                )
+            }
+            list
+        } catch (ex: Exception) {
+            Log.e("OfflineAnalysis", "Failed to load catalog from acg972/sku_metadata.json", ex)
+            emptyList()
+        }
+    }
+
+    fun loadAcg972ExpectedBitmap(context: Context): Bitmap {
+        return context.assets.open("acg972/expected_planogram.jpg").use { BitmapFactory.decodeStream(it) }
+            ?: throw AnalysisFailure("Could not load acg972/expected_planogram.jpg from assets.")
+    }
+
+    fun loadAcg972ActualBitmap(context: Context): Bitmap {
+        return context.assets.open("acg972/actual_display.jpg").use { BitmapFactory.decodeStream(it) }
+            ?: throw AnalysisFailure("Could not load acg972/actual_display.jpg from assets.")
+    }
+
+    suspend fun analyzeAcg972(
+        context: Context,
+        expected: Bitmap,
+        actual: Bitmap,
+        catalog: List<Sku>,
+        corners: List<Point>? = null,
+        isSampleImage: Boolean = true,
+        onProgress: (String) -> Unit
+    ): CvAnalysisResultData = withContext(Dispatchers.Default) {
+        onProgress("Initializing ACG972 OpenCV SIFT feature matcher…")
+        val analyzer = Acg972CvAnalyzer(context)
+
+        onProgress("Extracting SIFT descriptors & RANSAC homography verification for ACG972…")
+        val jsonResult = analyzer.analyze(actual, corners, isSampleImage)
+
+        val expectedFacings = jsonResult.getInt("expected_facings")
+        val matches = jsonResult.getInt("matches")
+        val mismatches = jsonResult.getInt("mismatches")
+        val extraFacings = jsonResult.optInt("extra_facings", 0)
+        val uncertain = jsonResult.getInt("uncertain")
+        val missing = 0
+        val exactSkuCompliance = if (jsonResult.isNull("exact_sku_compliance_percent")) null
+        else jsonResult.getDouble("exact_sku_compliance_percent")
+        val familyCompliancePercent = if (jsonResult.isNull("family_compliance_percent")) null
+        else jsonResult.getDouble("family_compliance_percent")
+
+        val findingsJson = jsonResult.getJSONArray("findings")
+        val findings = mutableListOf<Finding>()
+
+        for (i in 0 until findingsJson.length()) {
+            val item = findingsJson.getJSONObject(i)
+            val shelf = item.getInt("shelf")
+            val position = item.getInt("position")
+            val alignmentStr = item.optString("alignment", "PLANNED")
+            val expectedFamily = if (item.isNull("expected_family")) null else item.getString("expected_family")
+            val expectedArticleNo = if (item.isNull("expected_article_no")) null else item.getLong("expected_article_no")
+            val expectedProductName = item.optString("expected_product_name", expectedFamily ?: "Unassigned")
+            val observedArticleNo = if (item.isNull("observed_article_no")) null else item.getLong("observed_article_no")
+            val observedProductName = item.optString("observed_product_name", "Unresolved")
+            val inliers = item.getInt("inliers")
+            val verdictStr = item.getString("verdict")
+            val exactSkuVerdict = item.optString("exact_sku_verdict", "EXACT_SKU_MISMATCH")
+            val explanation = item.getString("explanation")
+
+            val alignmentEnum = if (alignmentStr == "EXTRA_FACING") Alignment.EXTRA else Alignment.PLANNED
+
+            val expectedSlot = Slot(
+                position = Position(shelf, position),
+                alignment = alignmentEnum,
+                presence = Presence.IDENTIFIED,
+                sku = expectedArticleNo?.toString() ?: expectedFamily ?: "Unassigned",
+                facings = 1,
+                box = null,
+                evidence = "Expected: $expectedProductName (Article #$expectedArticleNo)"
+            )
+
+            val observedPresence = if (observedArticleNo != null) Presence.IDENTIFIED else Presence.UNKNOWN
+
+            val observedSlot = Slot(
+                position = Position(shelf, position),
+                alignment = alignmentEnum,
+                presence = observedPresence,
+                sku = observedArticleNo?.toString() ?: expectedFamily,
+                facings = 1,
+                box = null,
+                evidence = "$observedProductName (Article #$observedArticleNo) — $explanation (Inliers: $inliers)"
+            )
+
+            val verdict = when (verdictStr) {
+                "MATCH" -> Verdict.MATCH
+                "MISMATCH" -> Verdict.MISMATCH
+                "EXTRA_FACING" -> Verdict.EXTRA_FACING
+                "FAMILY_MATCH", "FAMILY_MATCH_CANDIDATE" -> when (exactSkuVerdict) {
+                    "EXACT_SKU_MATCH" -> Verdict.MATCH
+                    "EXACT_SKU_UNCERTAIN" -> Verdict.UNCERTAIN
+                    else -> Verdict.MISMATCH
+                }
+                "FAMILY_MISMATCH", "FAMILY_MISMATCH_CANDIDATE" -> Verdict.MISMATCH
+                "EXACT_SKU_UNCERTAIN" -> Verdict.UNCERTAIN
+                else -> Verdict.UNCERTAIN
+            }
+
+            findings.add(Finding(expectedSlot, observedSlot, verdict, explanation))
+        }
+
+        val skuSummaries = catalog.map { sku ->
+            val exp = findings.count { it.expected?.sku == sku.articleNo || it.expected?.sku == sku.id }
+            val obs = findings.count { it.observed?.sku == sku.articleNo || it.observed?.sku == sku.id }
+            SkuFacingSummary(sku.id, sku.name, exp, obs)
+        }
+
+        CvAnalysisResultData(
+            status = "ANALYZED",
+            alignmentReliable = true,
+            needsAlignment = false,
+            reason = "ACG972 brand and exact SKU variant analysis completed successfully.",
             expectedFacings = expectedFacings,
             matches = matches,
             mismatches = mismatches,
@@ -481,6 +634,95 @@ internal object OfflineAnalysis {
             missing = missing,
             compliancePercent = compliancePercent,
             familyCompliancePercent = compliancePercent,
+            findings = findings,
+            skuFacingSummaries = skuSummaries
+        )
+    }
+
+    suspend fun analyzeDynamic(
+        context: Context,
+        displayWithSkus: com.planogram.compliance.data.room.DisplayWithSkus,
+        expected: Bitmap,
+        actual: Bitmap,
+        catalog: List<Sku>,
+        corners: List<Point>? = null,
+        onProgress: (String) -> Unit
+    ): CvAnalysisResultData = withContext(Dispatchers.Default) {
+        onProgress("Initializing Dynamic OpenCV Analyzer for ${displayWithSkus.display.displayId}…")
+        val analyzer = com.planogram.compliance.cv.DynamicCvAnalyzer(context)
+        val jsonResult = analyzer.analyze(displayWithSkus, actual, expected, corners, onProgress)
+
+        val expectedFacings = jsonResult.getInt("expected_facings")
+        val matches = jsonResult.getInt("matches")
+        val mismatches = jsonResult.getInt("mismatches")
+        val extraFacings = jsonResult.optInt("extra_facings", 0)
+        val uncertain = jsonResult.getInt("uncertain")
+        val exactSkuCompliance = jsonResult.optDouble("exact_sku_compliance_percent", 0.0)
+        val familyCompliancePercent = jsonResult.optDouble("family_compliance_percent", 0.0)
+
+        val findingsJson = jsonResult.getJSONArray("findings")
+        val findings = mutableListOf<Finding>()
+
+        for (i in 0 until findingsJson.length()) {
+            val item = findingsJson.getJSONObject(i)
+            val shelf = item.getInt("shelf")
+            val position = item.getInt("position")
+            val expectedArticleNo = if (item.isNull("expected_article_no")) null else item.getLong("expected_article_no")
+            val expectedProductName = item.optString("expected_product_name", "Product")
+            val observedArticleNo = if (item.isNull("observed_article_no")) null else item.getLong("observed_article_no")
+            val observedProductName = item.optString("observed_product_name", "Observed")
+            val verdictStr = item.getString("verdict")
+            val explanation = item.getString("explanation")
+
+            val expectedSlot = Slot(
+                position = Position(shelf, position),
+                alignment = Alignment.PLANNED,
+                presence = Presence.IDENTIFIED,
+                sku = expectedArticleNo?.toString() ?: "SKU",
+                facings = 1,
+                box = null,
+                evidence = "Expected: $expectedProductName (Article #$expectedArticleNo)"
+            )
+
+            val observedPresence = if (observedArticleNo != null) Presence.IDENTIFIED else Presence.UNKNOWN
+            val observedSlot = Slot(
+                position = Position(shelf, position),
+                alignment = Alignment.PLANNED,
+                presence = observedPresence,
+                sku = observedArticleNo?.toString() ?: "SKU",
+                facings = 1,
+                box = null,
+                evidence = "$observedProductName (Article #$observedArticleNo) — $explanation"
+            )
+
+            val verdict = when (verdictStr) {
+                "MATCH" -> Verdict.MATCH
+                "MISMATCH" -> Verdict.MISMATCH
+                else -> Verdict.UNCERTAIN
+            }
+
+            findings.add(Finding(expectedSlot, observedSlot, verdict, explanation))
+        }
+
+        val skuSummaries = catalog.map { sku ->
+            val exp = findings.count { it.expected?.sku == sku.articleNo || it.expected?.sku == sku.id }
+            val obs = findings.count { it.observed?.sku == sku.articleNo || it.observed?.sku == sku.id }
+            SkuFacingSummary(sku.id, sku.name, exp, obs)
+        }
+
+        CvAnalysisResultData(
+            status = "ANALYZED",
+            alignmentReliable = true,
+            needsAlignment = false,
+            reason = null,
+            expectedFacings = expectedFacings,
+            matches = matches,
+            mismatches = mismatches,
+            extraFacings = extraFacings,
+            uncertain = uncertain,
+            missing = 0,
+            compliancePercent = exactSkuCompliance,
+            familyCompliancePercent = familyCompliancePercent,
             findings = findings,
             skuFacingSummaries = skuSummaries
         )

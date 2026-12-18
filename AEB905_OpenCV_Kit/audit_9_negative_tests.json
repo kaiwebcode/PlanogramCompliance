@@ -1,0 +1,108 @@
+[
+  {
+    "test": "1. Blank Image",
+    "output": {
+      "status": "EMPTY",
+      "family_verdict": "FAMILY_MISMATCH",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "observed_article_no": null,
+      "observed_product_name": "Empty Slot",
+      "confidence": 0.0
+    }
+  },
+  {
+    "test": "2. Unrelated Image",
+    "output": {
+      "status": "UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": ""
+    }
+  },
+  {
+    "test": "3. Blurred Packaging",
+    "output": {
+      "status": "UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": ""
+    }
+  },
+  {
+    "test": "4. Same-Family Variant Swap",
+    "output": {
+      "status": "RECOGNIZED",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": "FEEL"
+    }
+  },
+  {
+    "test": "5. Different-Family Swap",
+    "output": {
+      "status": "UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": ""
+    }
+  },
+  {
+    "test": "6. Missing Product",
+    "output": {
+      "status": "EMPTY",
+      "family_verdict": "FAMILY_MISMATCH",
+      "exact_sku_verdict": "EXACT_SKU_MISMATCH",
+      "observed_article_no": null,
+      "observed_product_name": "Empty Slot",
+      "confidence": 0.0
+    }
+  },
+  {
+    "test": "7. Additional Product",
+    "output": {
+      "status": "UNCERTAIN",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": ""
+    }
+  },
+  {
+    "test": "8. Shuffled Catalogue Order",
+    "output": {
+      "status": "RECOGNIZED",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": "FEEL"
+    }
+  },
+  {
+    "test": "9. Modified Active/TotalCount",
+    "output": {
+      "status": "RECOGNIZED",
+      "family_verdict": "FAMILY_UNCERTAIN",
+      "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+      "observed_article_no": null,
+      "observed_product_name": "Unresolved Variant",
+      "confidence": 0.0,
+      "ocr_text": "FEEL"
+    }
+  }
+]

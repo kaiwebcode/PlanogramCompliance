@@ -1,0 +1,514 @@
+{
+  "display_id": "ACG972",
+  "total_shelves": 5,
+  "total_expected_facings": 39,
+  "expected_slots": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "article_no": 104897,
+      "product_name": "SKU 104897",
+      "upc": "",
+      "box": [
+        0.0,
+        0.05,
+        0.3333,
+        0.23
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "article_no": 361185,
+      "product_name": "HL NADEC VIRGIN ORGANIC OLIVE OIL 12/1LT",
+      "upc": "6281057260003",
+      "box": [
+        0.3333,
+        0.05,
+        0.6667,
+        0.23
+      ]
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "article_no": 361186,
+      "product_name": "HL NADEC VIRGIN ORGANIC OLIVE OIL 8/2LTR",
+      "upc": "6281057260096",
+      "box": [
+        0.6667,
+        0.05,
+        1.0,
+        0.23
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "article_no": 374570,
+      "product_name": "ALARD PALESTINIAN VRGN OLIVE OIL 12/1LTR",
+      "upc": "6253802050146",
+      "box": [
+        0.0,
+        0.23,
+        0.1,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "article_no": 387609,
+      "product_name": "SKU 387609",
+      "upc": "",
+      "box": [
+        0.1,
+        0.23,
+        0.2,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "article_no": 403522,
+      "product_name": "AL JAMEEL EXTRA VIRGIN OLIVE OIL 12/1LTR",
+      "upc": "6287011315420",
+      "box": [
+        0.2,
+        0.23,
+        0.3,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "article_no": 435855,
+      "product_name": "SKU 435855",
+      "upc": "",
+      "box": [
+        0.3,
+        0.23,
+        0.4,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "article_no": 435856,
+      "product_name": "SKU 435856",
+      "upc": "",
+      "box": [
+        0.4,
+        0.23,
+        0.5,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "article_no": 261529,
+      "product_name": "AFIA EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "6281011135866",
+      "box": [
+        0.5,
+        0.23,
+        0.6,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 7,
+      "article_no": 356491,
+      "product_name": "BAYTOUTI POMACE OLIVE OIL 12/500ML",
+      "upc": "5285004915580",
+      "box": [
+        0.6,
+        0.23,
+        0.7,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 8,
+      "article_no": 375117,
+      "product_name": "AL MARAI EXTRA VIRGIN OLIVE OIL 12/250ML",
+      "upc": "6281007055741",
+      "box": [
+        0.7,
+        0.23,
+        0.8,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 9,
+      "article_no": 321349,
+      "product_name": "HL AL-JOUF OLIVE OIL ORGANIC 12/500ML",
+      "upc": "6281100040507",
+      "box": [
+        0.8,
+        0.23,
+        0.9,
+        0.41
+      ]
+    },
+    {
+      "shelf": 2,
+      "position": 10,
+      "article_no": 361187,
+      "product_name": "HL NADEC ORGANC OLIV OIL 12/500ML",
+      "upc": "6281057100477",
+      "box": [
+        0.9,
+        0.23,
+        1.0,
+        0.41
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "article_no": 369637,
+      "product_name": "TM VIRGIN OLIVE OIL, SYRIA 12/500ML",
+      "upc": "2800003696372",
+      "box": [
+        0.0,
+        0.41,
+        0.2,
+        0.59
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "article_no": 201836,
+      "product_name": "RAHMA EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "6291003053443",
+      "box": [
+        0.2,
+        0.41,
+        0.4,
+        0.59
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "article_no": 393142,
+      "product_name": "HL WATANIA ORG OLIVE OIL 24/250ML",
+      "upc": "6281062526422",
+      "box": [
+        0.4,
+        0.41,
+        0.6,
+        0.59
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "article_no": 369633,
+      "product_name": "TM POMACE OLIVE OIL, SPAIN 12/250ML",
+      "upc": "2800003696334",
+      "box": [
+        0.6,
+        0.41,
+        0.8,
+        0.59
+      ]
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "article_no": 364540,
+      "product_name": "AL-JOUF OLIVE OIL 12/750ML",
+      "upc": "6281100044055",
+      "box": [
+        0.8,
+        0.41,
+        1.0,
+        0.59
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "article_no": 156810,
+      "product_name": "AL WAZIR OLIVE OIL X/VIRGIN 12/500ML",
+      "upc": "8428483100086",
+      "box": [
+        0.0,
+        0.59,
+        0.1667,
+        0.77
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "article_no": 279694,
+      "product_name": "AL MARAI EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "6281007033114",
+      "box": [
+        0.1667,
+        0.59,
+        0.3333,
+        0.77
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "article_no": 349529,
+      "product_name": "AL WAZIR OLIVE OIL X/VIRGIN 12/250ML",
+      "upc": "8428483100123",
+      "box": [
+        0.3333,
+        0.59,
+        0.5,
+        0.77
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "article_no": 356489,
+      "product_name": "BAYTOUTI EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "5285004917157",
+      "box": [
+        0.5,
+        0.59,
+        0.6667,
+        0.77
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "article_no": 104683,
+      "product_name": "AL WAZIR OLIVE OIL 12/500ML",
+      "upc": "8428483100017",
+      "box": [
+        0.6667,
+        0.59,
+        0.8333,
+        0.77
+      ]
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "article_no": 104897,
+      "product_name": "SKU 104897",
+      "upc": "",
+      "box": [
+        0.8333,
+        0.59,
+        1.0,
+        0.77
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "article_no": 361185,
+      "product_name": "HL NADEC VIRGIN ORGANIC OLIVE OIL 12/1LT",
+      "upc": "6281057260003",
+      "box": [
+        0.0,
+        0.77,
+        0.0667,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "article_no": 361186,
+      "product_name": "HL NADEC VIRGIN ORGANIC OLIVE OIL 8/2LTR",
+      "upc": "6281057260096",
+      "box": [
+        0.0667,
+        0.77,
+        0.1333,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "article_no": 374570,
+      "product_name": "ALARD PALESTINIAN VRGN OLIVE OIL 12/1LTR",
+      "upc": "6253802050146",
+      "box": [
+        0.1333,
+        0.77,
+        0.2,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "article_no": 387609,
+      "product_name": "SKU 387609",
+      "upc": "",
+      "box": [
+        0.2,
+        0.77,
+        0.2667,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "article_no": 403522,
+      "product_name": "AL JAMEEL EXTRA VIRGIN OLIVE OIL 12/1LTR",
+      "upc": "6287011315420",
+      "box": [
+        0.2667,
+        0.77,
+        0.3333,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "article_no": 435855,
+      "product_name": "SKU 435855",
+      "upc": "",
+      "box": [
+        0.3333,
+        0.77,
+        0.4,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 7,
+      "article_no": 435856,
+      "product_name": "SKU 435856",
+      "upc": "",
+      "box": [
+        0.4,
+        0.77,
+        0.4667,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 8,
+      "article_no": 261529,
+      "product_name": "AFIA EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "6281011135866",
+      "box": [
+        0.4667,
+        0.77,
+        0.5333,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 9,
+      "article_no": 356491,
+      "product_name": "BAYTOUTI POMACE OLIVE OIL 12/500ML",
+      "upc": "5285004915580",
+      "box": [
+        0.5333,
+        0.77,
+        0.6,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 10,
+      "article_no": 375117,
+      "product_name": "AL MARAI EXTRA VIRGIN OLIVE OIL 12/250ML",
+      "upc": "6281007055741",
+      "box": [
+        0.6,
+        0.77,
+        0.6667,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 11,
+      "article_no": 321349,
+      "product_name": "HL AL-JOUF OLIVE OIL ORGANIC 12/500ML",
+      "upc": "6281100040507",
+      "box": [
+        0.6667,
+        0.77,
+        0.7333,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 12,
+      "article_no": 361187,
+      "product_name": "HL NADEC ORGANC OLIV OIL 12/500ML",
+      "upc": "6281057100477",
+      "box": [
+        0.7333,
+        0.77,
+        0.8,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 13,
+      "article_no": 369637,
+      "product_name": "TM VIRGIN OLIVE OIL, SYRIA 12/500ML",
+      "upc": "2800003696372",
+      "box": [
+        0.8,
+        0.77,
+        0.8667,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 14,
+      "article_no": 201836,
+      "product_name": "RAHMA EXTRA VIRGIN OLIVE OIL 12/500ML",
+      "upc": "6291003053443",
+      "box": [
+        0.8667,
+        0.77,
+        0.9333,
+        0.96
+      ]
+    },
+    {
+      "shelf": 5,
+      "position": 15,
+      "article_no": 393142,
+      "product_name": "HL WATANIA ORG OLIVE OIL 24/250ML",
+      "upc": "6281062526422",
+      "box": [
+        0.9333,
+        0.77,
+        1.0,
+        0.96
+      ]
+    }
+  ]
+}

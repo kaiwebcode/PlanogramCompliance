@@ -1,0 +1,1461 @@
+{
+  "display_id": "AEB905",
+  "expected_facings_count": 96,
+  "independently_detected_actual_facings_count": 15,
+  "exact_matches": 0,
+  "variant_substitutions": 0,
+  "misplaced_products": 0,
+  "missing_facings": 81,
+  "extra_facings": 0,
+  "uncertain_count": 15,
+  "recognition_coverage_percent": 0.0,
+  "family_compliance_percent": 0.0,
+  "exact_sku_compliance_percent": 0.0,
+  "expected_facings": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.0,
+        0.03828483920367534,
+        0.06237424547283702,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "SWEEON"
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.03828483920367534,
+        0.12474849094567404,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "PACKETS"
+    },
+    {
+      "shelf": 1,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.03828483920367534,
+        0.18712273641851107,
+        0.17304747320061256
+      ],
+      "article_no": "291475",
+      "product_name": "HL SPLENDA SWTNER (NO CALORIE) 1/700EA",
+      "ocr_text": "SPLENDA PERU"
+    },
+    {
+      "shelf": 1,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.03828483920367534,
+        0.24949698189134809,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "HAMNO"
+    },
+    {
+      "shelf": 1,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.03828483920367534,
+        0.3118712273641851,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "GINITS RAKK"
+    },
+    {
+      "shelf": 1,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.03828483920367534,
+        0.37424547283702214,
+        0.17304747320061256
+      ],
+      "article_no": "371002",
+      "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+      "ocr_text": "ORGALLLS FRENCHROAST DIEIRSAL"
+    },
+    {
+      "shelf": 1,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.03828483920367534,
+        0.43661971830985913,
+        0.17304747320061256
+      ],
+      "article_no": "385812",
+      "product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+      "ocr_text": "COFLEE"
+    },
+    {
+      "shelf": 1,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.03828483920367534,
+        0.49899396378269617,
+        0.17304747320061256
+      ],
+      "article_no": "365681",
+      "product_name": "Nescafe Gold Organic 100g",
+      "ocr_text": "NESCAFE GOLD"
+    },
+    {
+      "shelf": 1,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.03828483920367534,
+        0.5613682092555332,
+        0.17304747320061256
+      ],
+      "article_no": "310555",
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "ocr_text": "NATUR OCOFFEE"
+    },
+    {
+      "shelf": 1,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.03828483920367534,
+        0.6237424547283702,
+        0.17304747320061256
+      ],
+      "article_no": "310555",
+      "product_name": "HL NATURGREEN BIOCOFFEE INSTANT COFFEE 100G",
+      "ocr_text": "NATUR CREEN BIOCOFFEE"
+    },
+    {
+      "shelf": 1,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.03828483920367534,
+        0.6861167002012073,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.03828483920367534,
+        0.7484909456740443,
+        0.17304747320061256
+      ],
+      "article_no": "404211",
+      "product_name": "HL JODAIN POLYFLOR NATURAL HONEY 12/400G",
+      "ocr_text": "JODAIN"
+    },
+    {
+      "shelf": 1,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.03828483920367534,
+        0.8108651911468813,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.03828483920367534,
+        0.8732394366197183,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.03828483920367534,
+        0.9356136820925554,
+        0.17304747320061256
+      ],
+      "article_no": "424223",
+      "product_name": "HL O ORGNC  HERBAL TEA REST 6/16CT",
+      "ocr_text": "ORGANIC RONHT"
+    },
+    {
+      "shelf": 1,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.03828483920367534,
+        0.9979879275653923,
+        0.17304747320061256
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 1,
+      "box": [
+        0.0,
+        0.24885145482388973,
+        0.06237424547283702,
+        0.33843797856049007
+      ],
+      "article_no": "345634",
+      "product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+      "ocr_text": "LEMON GINGER"
+    },
+    {
+      "shelf": 2,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.24885145482388973,
+        0.12474849094567404,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.24885145482388973,
+        0.18712273641851107,
+        0.33843797856049007
+      ],
+      "article_no": "424225",
+      "product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "ocr_text": "ANGINES DISEST"
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.24885145482388973,
+        0.24949698189134809,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.24885145482388973,
+        0.3118712273641851,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.24885145482388973,
+        0.37424547283702214,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "DAMOMLKE"
+    },
+    {
+      "shelf": 2,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.24885145482388973,
+        0.43661971830985913,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "ORAE"
+    },
+    {
+      "shelf": 2,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.24885145482388973,
+        0.49899396378269617,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "NIC ORS"
+    },
+    {
+      "shelf": 2,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.24885145482388973,
+        0.5613682092555332,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "NIC ORA"
+    },
+    {
+      "shelf": 2,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.24885145482388973,
+        0.6237424547283702,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "ANIC"
+    },
+    {
+      "shelf": 2,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.24885145482388973,
+        0.6861167002012073,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.24885145482388973,
+        0.7484909456740443,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.24885145482388973,
+        0.8108651911468813,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.24885145482388973,
+        0.8732394366197183,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.24885145482388973,
+        0.9356136820925554,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.24885145482388973,
+        0.9979879275653923,
+        0.33843797856049007
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 1,
+      "box": [
+        0.0,
+        0.4127105666156202,
+        0.06237424547283702,
+        0.5038284839203675
+      ],
+      "article_no": "424222",
+      "product_name": "HL O ORAGAIC CINNAMON SPICE HERBAL TEA 1.34OZ",
+      "ocr_text": "ORAANICS SPIKE CINNAM"
+    },
+    {
+      "shelf": 3,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.4127105666156202,
+        0.12474849094567404,
+        0.5038284839203675
+      ],
+      "article_no": "424222",
+      "product_name": "HL O ORAGAIC CINNAMON SPICE HERBAL TEA 1.34OZ",
+      "ocr_text": "ORAANICS SPICE SINNAMON"
+    },
+    {
+      "shelf": 3,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.4127105666156202,
+        0.18712273641851107,
+        0.5038284839203675
+      ],
+      "article_no": "424224",
+      "product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "ocr_text": "ENERGY"
+    },
+    {
+      "shelf": 3,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.4127105666156202,
+        0.24949698189134809,
+        0.5038284839203675
+      ],
+      "article_no": "424224",
+      "product_name": "HL O ORGNC HERBAL TEA ENERGY 6/16CT",
+      "ocr_text": "ENER"
+    },
+    {
+      "shelf": 3,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.4127105666156202,
+        0.3118712273641851,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.4127105666156202,
+        0.37424547283702214,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.4127105666156202,
+        0.43661971830985913,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.4127105666156202,
+        0.49899396378269617,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "NISEST"
+    },
+    {
+      "shelf": 3,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.4127105666156202,
+        0.5613682092555332,
+        0.5038284839203675
+      ],
+      "article_no": "424225",
+      "product_name": "HL O ORGNC HERBAL TEA DIGEST 6/16CT",
+      "ocr_text": "DISEST"
+    },
+    {
+      "shelf": 3,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.4127105666156202,
+        0.6237424547283702,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.4127105666156202,
+        0.6861167002012073,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.4127105666156202,
+        0.7484909456740443,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.4127105666156202,
+        0.8108651911468813,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.4127105666156202,
+        0.8732394366197183,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.4127105666156202,
+        0.9356136820925554,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.4127105666156202,
+        0.9979879275653923,
+        0.5038284839203675
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 4,
+      "position": 1,
+      "box": [
+        0.0,
+        0.5765696784073507,
+        0.06237424547283702,
+        0.669218989280245
+      ],
+      "article_no": "345636",
+      "product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+      "ocr_text": "IMMUNE SUPPOR"
+    },
+    {
+      "shelf": 4,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.5765696784073507,
+        0.12474849094567404,
+        0.669218989280245
+      ],
+      "article_no": "345631",
+      "product_name": "HL YOGITEA RELAX 6/EA",
+      "ocr_text": "RELAX"
+    },
+    {
+      "shelf": 4,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.5765696784073507,
+        0.18712273641851107,
+        0.669218989280245
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "THUROATCOM"
+    },
+    {
+      "shelf": 4,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.5765696784073507,
+        0.24949698189134809,
+        0.669218989280245
+      ],
+      "article_no": "345630",
+      "product_name": "HL YOGITEA STOMACH EASE 30.6G",
+      "ocr_text": "ORT STOMACHE"
+    },
+    {
+      "shelf": 4,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.5765696784073507,
+        0.3118712273641851,
+        0.669218989280245
+      ],
+      "article_no": "345633",
+      "product_name": "HL YOGI TEA FEEL PURE 30.6G",
+      "ocr_text": "ASE FEEL"
+    },
+    {
+      "shelf": 4,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.5765696784073507,
+        0.37424547283702214,
+        0.669218989280245
+      ],
+      "article_no": "380835",
+      "product_name": "HL YOGITEA TURMERIC CHAI 34.0G",
+      "ocr_text": "TURMERIC"
+    },
+    {
+      "shelf": 4,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.5765696784073507,
+        0.43661971830985913,
+        0.669218989280245
+      ],
+      "article_no": "345629",
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "ocr_text": "CHA BLACK"
+    },
+    {
+      "shelf": 4,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.5765696784073507,
+        0.49899396378269617,
+        0.669218989280245
+      ],
+      "article_no": "345629",
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "ocr_text": "CHAI BEDT"
+    },
+    {
+      "shelf": 4,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.5765696784073507,
+        0.5613682092555332,
+        0.669218989280245
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "IME BED"
+    },
+    {
+      "shelf": 4,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.5765696784073507,
+        0.6237424547283702,
+        0.669218989280245
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "TIME CNGE"
+    },
+    {
+      "shelf": 4,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.5765696784073507,
+        0.6861167002012073,
+        0.669218989280245
+      ],
+      "article_no": "345628",
+      "product_name": "HL YOGITEA CLASSIC 6/EA",
+      "ocr_text": "LEMO CLASS"
+    },
+    {
+      "shelf": 4,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.5765696784073507,
+        0.7484909456740443,
+        0.669218989280245
+      ],
+      "article_no": "345629",
+      "product_name": "YOGI TEA BLACK CHAI 37.4G",
+      "ocr_text": "CHAI"
+    },
+    {
+      "shelf": 4,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.5765696784073507,
+        0.8108651911468813,
+        0.669218989280245
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "AGALL JBI"
+    },
+    {
+      "shelf": 4,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.5765696784073507,
+        0.8732394366197183,
+        0.669218989280245
+      ],
+      "article_no": "353925",
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "ocr_text": "AIRLAMS SLULAGAVE ORGANIC"
+    },
+    {
+      "shelf": 4,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.5765696784073507,
+        0.9356136820925554,
+        0.669218989280245
+      ],
+      "article_no": "353925",
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "ocr_text": "AIRLAMS BLULAGAVE RGANIT"
+    },
+    {
+      "shelf": 4,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.5765696784073507,
+        0.9979879275653923,
+        0.669218989280245
+      ],
+      "article_no": "353925",
+      "product_name": "HL KS ORGANIC BLUE AGAVE 480ML",
+      "ocr_text": "AIRLAMS BLUEAGAVE"
+    },
+    {
+      "shelf": 5,
+      "position": 1,
+      "box": [
+        0.0,
+        0.7695252679938744,
+        0.06237424547283702,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.7695252679938744,
+        0.12474849094567404,
+        0.8346094946401225
+      ],
+      "article_no": "394573",
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "ocr_text": "GREY"
+    },
+    {
+      "shelf": 5,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.7695252679938744,
+        0.18712273641851107,
+        0.8346094946401225
+      ],
+      "article_no": "394573",
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "ocr_text": "GREY"
+    },
+    {
+      "shelf": 5,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.7695252679938744,
+        0.24949698189134809,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "ASRGRCY"
+    },
+    {
+      "shelf": 5,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.7695252679938744,
+        0.3118712273641851,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.7695252679938744,
+        0.37424547283702214,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.7695252679938744,
+        0.43661971830985913,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.7695252679938744,
+        0.49899396378269617,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.7695252679938744,
+        0.5613682092555332,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "HES"
+    },
+    {
+      "shelf": 5,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.7695252679938744,
+        0.6237424547283702,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "MATCI"
+    },
+    {
+      "shelf": 5,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.7695252679938744,
+        0.6861167002012073,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.7695252679938744,
+        0.7484909456740443,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.7695252679938744,
+        0.8108651911468813,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.7695252679938744,
+        0.8732394366197183,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.7695252679938744,
+        0.9356136820925554,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.7695252679938744,
+        0.9979879275653923,
+        0.8346094946401225
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 1,
+      "box": [
+        0.0,
+        0.9295558958652373,
+        0.06237424547283702,
+        0.9754977029096478
+      ],
+      "article_no": "394573",
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "ocr_text": "EARL GREY"
+    },
+    {
+      "shelf": 6,
+      "position": 2,
+      "box": [
+        0.06237424547283702,
+        0.9295558958652373,
+        0.12474849094567404,
+        0.9754977029096478
+      ],
+      "article_no": "394573",
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "ocr_text": "EARL GREY"
+    },
+    {
+      "shelf": 6,
+      "position": 3,
+      "box": [
+        0.12474849094567404,
+        0.9295558958652373,
+        0.18712273641851107,
+        0.9754977029096478
+      ],
+      "article_no": "394573",
+      "product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+      "ocr_text": "EAF GREY"
+    },
+    {
+      "shelf": 6,
+      "position": 4,
+      "box": [
+        0.18712273641851107,
+        0.9295558958652373,
+        0.24949698189134809,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 5,
+      "box": [
+        0.24949698189134809,
+        0.9295558958652373,
+        0.3118712273641851,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 6,
+      "box": [
+        0.3118712273641851,
+        0.9295558958652373,
+        0.37424547283702214,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 7,
+      "box": [
+        0.37424547283702214,
+        0.9295558958652373,
+        0.43661971830985913,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 8,
+      "box": [
+        0.43661971830985913,
+        0.9295558958652373,
+        0.49899396378269617,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "ACENAP"
+    },
+    {
+      "shelf": 6,
+      "position": 9,
+      "box": [
+        0.49899396378269617,
+        0.9295558958652373,
+        0.5613682092555332,
+        0.9754977029096478
+      ],
+      "article_no": "391386",
+      "product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "ocr_text": "CLERSIRS SENCHA"
+    },
+    {
+      "shelf": 6,
+      "position": 10,
+      "box": [
+        0.5613682092555332,
+        0.9295558958652373,
+        0.6237424547283702,
+        0.9754977029096478
+      ],
+      "article_no": "391386",
+      "product_name": "HL CSPRING ORG MATCHA SENCHA",
+      "ocr_text": "CLERSIRS SENCHA"
+    },
+    {
+      "shelf": 6,
+      "position": 11,
+      "box": [
+        0.6237424547283702,
+        0.9295558958652373,
+        0.6861167002012073,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": "AATHA"
+    },
+    {
+      "shelf": 6,
+      "position": 12,
+      "box": [
+        0.6861167002012073,
+        0.9295558958652373,
+        0.7484909456740443,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 13,
+      "box": [
+        0.7484909456740443,
+        0.9295558958652373,
+        0.8108651911468813,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 14,
+      "box": [
+        0.8108651911468813,
+        0.9295558958652373,
+        0.8732394366197183,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 15,
+      "box": [
+        0.8732394366197183,
+        0.9295558958652373,
+        0.9356136820925554,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 16,
+      "box": [
+        0.9356136820925554,
+        0.9295558958652373,
+        0.9979879275653923,
+        0.9754977029096478
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    }
+  ],
+  "actual_facings": [
+    {
+      "shelf": 1,
+      "position": 1,
+      "box": [
+        0.11125654450261781,
+        0.07990196078431372,
+        0.16459424083769633,
+        0.21985294117647058
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 1,
+      "position": 2,
+      "box": [
+        0.21040575916230367,
+        0.07990196078431372,
+        0.27225130890052357,
+        0.21985294117647058
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 3,
+      "box": [
+        0.0137434554973822,
+        0.21985294117647058,
+        0.05170157068062827,
+        0.35
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 4,
+      "box": [
+        0.06609947643979057,
+        0.21985294117647058,
+        0.09980366492146597,
+        0.35
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 2,
+      "position": 5,
+      "box": [
+        0.8642015706806283,
+        0.21985294117647058,
+        0.9571335078534031,
+        0.35
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 6,
+      "box": [
+        0.03174083769633508,
+        0.35,
+        0.08965968586387435,
+        0.4698529411764706
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 3,
+      "position": 7,
+      "box": [
+        0.10013089005235602,
+        0.35,
+        0.1642670157068063,
+        0.4698529411764706
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 4,
+      "position": 8,
+      "box": [
+        0.0,
+        0.4698529411764706,
+        0.07460732984293193,
+        0.5899509803921569
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 4,
+      "position": 9,
+      "box": [
+        0.09456806282722513,
+        0.4698529411764706,
+        0.14397905759162305,
+        0.5899509803921569
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 4,
+      "position": 10,
+      "box": [
+        0.8226439790575916,
+        0.4698529411764706,
+        0.8602748691099477,
+        0.5899509803921569
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 11,
+      "box": [
+        0.012434554973821989,
+        0.5899509803921569,
+        0.08017015706806283,
+        0.7098039215686275
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 5,
+      "position": 12,
+      "box": [
+        0.08867801047120419,
+        0.5899509803921569,
+        0.16230366492146597,
+        0.7098039215686275
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 13,
+      "box": [
+        0.007198952879581152,
+        0.7098039215686275,
+        0.08049738219895287,
+        0.8799019607843137
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 14,
+      "box": [
+        0.1106020942408377,
+        0.7098039215686275,
+        0.14856020942408377,
+        0.8799019607843137
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    },
+    {
+      "shelf": 6,
+      "position": 15,
+      "box": [
+        0.16001308900523561,
+        0.7098039215686275,
+        0.20091623036649214,
+        0.8799019607843137
+      ],
+      "article_no": null,
+      "product_name": null,
+      "ocr_text": ""
+    }
+  ]
+}

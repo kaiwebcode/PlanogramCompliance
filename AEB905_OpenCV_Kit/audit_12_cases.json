@@ -1,0 +1,446 @@
+[
+  {
+    "shelf": 1,
+    "position": 1,
+    "box": [
+      0.0,
+      0.1,
+      0.0625,
+      0.22
+    ],
+    "expected_article_no": "345629",
+    "expected_product_name": "YOGI TEA BLACK CHAI 37.4G",
+    "verified_article_no": "345629",
+    "verified_product_name": "YOGI TEA BLACK CHAI 37.4G",
+    "predicted_article_no": "345629",
+    "predicted_product_name": "YOGI TEA BLACK CHAI 37.4G",
+    "ocr_text": "99",
+    "top_3_candidates": [
+      {
+        "article_no": "333659",
+        "product_name": "HL NATURELAND BARLEY COFFEE 9/100G",
+        "score": 0.0278
+      },
+      {
+        "article_no": "391552",
+        "product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+        "score": 0.0278
+      },
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 1,
+    "position": 6,
+    "box": [
+      0.3125,
+      0.1,
+      0.375,
+      0.22
+    ],
+    "expected_article_no": "298475",
+    "expected_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+    "verified_article_no": "298475",
+    "verified_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+    "predicted_article_no": "298475",
+    "predicted_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+    "ocr_text": "698",
+    "top_3_candidates": [
+      {
+        "article_no": "391552",
+        "product_name": "HL ORG YASMEEN DATES SYRUP 12/690G",
+        "score": 0.0541
+      },
+      {
+        "article_no": "345631",
+        "product_name": "HL YOGITEA RELAX 6/EA",
+        "score": 0.0417
+      },
+      {
+        "article_no": "345628",
+        "product_name": "HL YOGITEA CLASSIC 6/EA",
+        "score": 0.0385
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 2,
+    "position": 2,
+    "box": [
+      0.0625,
+      0.22,
+      0.125,
+      0.34
+    ],
+    "expected_article_no": "413957",
+    "expected_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+    "verified_article_no": "413957",
+    "verified_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+    "predicted_article_no": "413957",
+    "predicted_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+    "ocr_text": "",
+    "top_3_candidates": [
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      },
+      {
+        "article_no": "371002",
+        "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+        "score": 0.0
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 2,
+    "position": 8,
+    "box": [
+      0.4375,
+      0.22,
+      0.5,
+      0.34
+    ],
+    "expected_article_no": "345636",
+    "expected_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+    "verified_article_no": "390545",
+    "verified_product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+    "predicted_article_no": "390545",
+    "predicted_product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+    "ocr_text": "talm RGANIC TIWONL NFLSION",
+    "top_3_candidates": [
+      {
+        "article_no": "390545",
+        "product_name": "CLIPPER LEMON AND GINGER ORGANIC INFUSION TEA BAG 50G",
+        "score": 0.8025
+      },
+      {
+        "article_no": "413957",
+        "product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+        "score": 0.5222
+      },
+      {
+        "article_no": "327655",
+        "product_name": "HL ORGANIC LARDER ORGANIC HONEY FOREST 350G",
+        "score": 0.5174
+      }
+    ],
+    "confidence": 80.25,
+    "verdict": "EXACT_SKU_MISMATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 3,
+    "position": 3,
+    "box": [
+      0.1429,
+      0.34,
+      0.2143,
+      0.46
+    ],
+    "expected_article_no": "345634",
+    "expected_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+    "verified_article_no": "345634",
+    "verified_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+    "predicted_article_no": "345634",
+    "predicted_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+    "ocr_text": "17.99 ortanlcs",
+    "top_3_candidates": [
+      {
+        "article_no": "365681",
+        "product_name": "Nescafe Gold Organic 100g",
+        "score": 0.1538
+      },
+      {
+        "article_no": "385812",
+        "product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+        "score": 0.1458
+      },
+      {
+        "article_no": "391386",
+        "product_name": "HL CSPRING ORG MATCHA SENCHA",
+        "score": 0.1429
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 3,
+    "position": 10,
+    "box": [
+      0.6429,
+      0.34,
+      0.7143,
+      0.46
+    ],
+    "expected_article_no": "321557",
+    "expected_product_name": "Sweet n Low poon for Spoon 12/40g",
+    "verified_article_no": "321557",
+    "verified_product_name": "Sweet n Low poon for Spoon 12/40g",
+    "predicted_article_no": "321557",
+    "predicted_product_name": "Sweet n Low poon for Spoon 12/40g",
+    "ocr_text": "coconm milk",
+    "top_3_candidates": [
+      {
+        "article_no": "291638",
+        "product_name": "HL O ORGANIC D/AMBER PURE MAPLE 12/8Z",
+        "score": 0.1458
+      },
+      {
+        "article_no": "391385",
+        "product_name": "HL CSPRING ORG MATCHA THREE MINT",
+        "score": 0.1395
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.1282
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 4,
+    "position": 1,
+    "box": [
+      0.0,
+      0.46,
+      0.0667,
+      0.58
+    ],
+    "expected_article_no": "424226",
+    "expected_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+    "verified_article_no": "424226",
+    "verified_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+    "predicted_article_no": "424226",
+    "predicted_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+    "ocr_text": "",
+    "top_3_candidates": [
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      },
+      {
+        "article_no": "371002",
+        "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+        "score": 0.0
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 4,
+    "position": 7,
+    "box": [
+      0.4,
+      0.46,
+      0.4667,
+      0.58
+    ],
+    "expected_article_no": "324671",
+    "expected_product_name": "HL NATURELAND FOREST HNY 6/500G",
+    "verified_article_no": "324671",
+    "verified_product_name": "HL NATURELAND FOREST HNY 6/500G",
+    "predicted_article_no": "324671",
+    "predicted_product_name": "HL NATURELAND FOREST HNY 6/500G",
+    "ocr_text": "",
+    "top_3_candidates": [
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      },
+      {
+        "article_no": "371002",
+        "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+        "score": 0.0
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 5,
+    "position": 4,
+    "box": [
+      0.2,
+      0.58,
+      0.2667,
+      0.7
+    ],
+    "expected_article_no": "394573",
+    "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+    "verified_article_no": "345633",
+    "verified_product_name": "HL YOGI TEA FEEL PURE 30.6G",
+    "predicted_article_no": "345633",
+    "predicted_product_name": "HL YOGI TEA FEEL PURE 30.6G",
+    "ocr_text": "Feel Pu",
+    "top_3_candidates": [
+      {
+        "article_no": "345633",
+        "product_name": "HL YOGI TEA FEEL PURE 30.6G",
+        "score": 0.6059
+      },
+      {
+        "article_no": "321557",
+        "product_name": "Sweet n Low poon for Spoon 12/40g",
+        "score": 0.125
+      },
+      {
+        "article_no": "385812",
+        "product_name": "HL O ORGANIC INSTANT COFFEE 3.53OZ",
+        "score": 0.0976
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MISMATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 5,
+    "position": 12,
+    "box": [
+      0.7333,
+      0.58,
+      0.8,
+      0.7
+    ],
+    "expected_article_no": "345635",
+    "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+    "verified_article_no": "345635",
+    "verified_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+    "predicted_article_no": "345635",
+    "predicted_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+    "ocr_text": "MAP",
+    "top_3_candidates": [
+      {
+        "article_no": "298475",
+        "product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+        "score": 0.0811
+      },
+      {
+        "article_no": "291638",
+        "product_name": "HL O ORGANIC D/AMBER PURE MAPLE 12/8Z",
+        "score": 0.075
+      },
+      {
+        "article_no": "345633",
+        "product_name": "HL YOGI TEA FEEL PURE 30.6G",
+        "score": 0.0667
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 6,
+    "position": 2,
+    "box": [
+      0.0625,
+      0.7,
+      0.125,
+      0.88
+    ],
+    "expected_article_no": "371553",
+    "expected_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+    "verified_article_no": "371553",
+    "verified_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+    "predicted_article_no": "371553",
+    "predicted_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+    "ocr_text": "",
+    "top_3_candidates": [
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      },
+      {
+        "article_no": "371002",
+        "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+        "score": 0.0
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  },
+  {
+    "shelf": 6,
+    "position": 14,
+    "box": [
+      0.8125,
+      0.7,
+      0.875,
+      0.88
+    ],
+    "expected_article_no": "381347",
+    "expected_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+    "verified_article_no": "381347",
+    "verified_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+    "predicted_article_no": "381347",
+    "predicted_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+    "ocr_text": "",
+    "top_3_candidates": [
+      {
+        "article_no": "345635",
+        "product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+        "score": 0.0
+      },
+      {
+        "article_no": "371002",
+        "product_name": "HL O ORGANICS COFFEE GROUND ARABICA MEDIUM ROAST C",
+        "score": 0.0
+      },
+      {
+        "article_no": "412421",
+        "product_name": "HL WATANIA ACACIA HONEY 250G",
+        "score": 0.0
+      }
+    ],
+    "confidence": 75.0,
+    "verdict": "EXACT_SKU_MATCH",
+    "correct_against_verified": true
+  }
+]

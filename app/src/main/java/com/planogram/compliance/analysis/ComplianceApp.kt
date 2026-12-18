@@ -54,13 +54,14 @@ internal fun ComplianceApp(model: ComplianceViewModel = viewModel()) {
                 title = {
                     Column {
                         Text(
-                            "Planogram Compliance",
+                            state.selectedDisplayId?.let { "Display $it (${state.selectedStore ?: "S507"})" } ?: "Planogram Compliance",
                             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
                         )
                         Text(
-                            when (state.activeDataset) {
+                            state.selectedDisplayId?.let { "Room DB Dynamic Display Analyzer" } ?: when (state.activeDataset) {
+                                ActiveDataset.ACG972 -> "ACG972 Cooking & Olive Oil SIFT Analyzer"
                                 ActiveDataset.ACH025 -> "ACH025 Real-Retail SIFT & RANSAC Analyzer"
-                                ActiveDataset.AEB905 -> "AEB905 Health & Beauty SIFT Analyzer"
+                                ActiveDataset.AEB905 -> "ACH025 Health & Beauty SIFT Analyzer"
                                 ActiveDataset.PG001 -> "PG001 Confectionery Template Matching Fixture"
                             },
                             style = MaterialTheme.typography.labelMedium,
@@ -184,6 +185,20 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
     ) {
         // Dataset Selector
         item {
+            Button(
+                onClick = {
+                    val intent = android.content.Intent(context, com.planogram.compliance.feature.display.DisplayListActivity::class.java)
+                    context.startActivity(intent)
+                },
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
+            ) {
+                Text("All Displays (Room DB - 114 Displays)", style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold))
+            }
+        }
+
+        item {
             ElevatedCard(
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth()
@@ -221,6 +236,7 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
                         when (state.activeDataset) {
+                            ActiveDataset.ACG972 -> "ACG972 Cooking & Olive Oil Display"
                             ActiveDataset.ACH025 -> "ACH025 Cereal Real-Retail Display"
                             ActiveDataset.AEB905 -> "AEB905 Organic Tea & Honey Display"
                             ActiveDataset.PG001 -> "PG001 Confectionery Display"
@@ -232,6 +248,7 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
                     )
                     Text(
                         when (state.activeDataset) {
+                            ActiveDataset.ACG972 -> "Active cooking & olive oil dataset with 39 catalogue SKUs, expected planogram and actual photograph (39 facings across 6 shelves)."
                             ActiveDataset.ACH025 -> "Active real-retail cereal dataset with 12 official SKU metadata records, expected planogram (35 slots) and actual retail photograph (36 fronts)."
                             ActiveDataset.AEB905 -> "Active health & beauty dataset with 48 catalogue records (12 available, 36 unavailable), expected planogram and actual photograph (48 facings across 6 shelves)."
                             ActiveDataset.PG001 -> "Regression fixture: PG001 confectionery display with 6 SKUs and 14 expected facings."
@@ -384,11 +401,16 @@ private fun ApprovedScreen(state: ComplianceState, model: ComplianceViewModel) {
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) {
+                    if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) {
                         val availCount = state.catalog.count { it.available }
                         val unavailCount = state.catalog.size - availCount
                         val availPct = if (state.catalog.isNotEmpty()) availCount * 100.0 / state.catalog.size else 0.0
-                        val datasetName = if (state.activeDataset == ActiveDataset.ACH025) "ACH025" else "AEB905"
+                        val datasetName = when (state.activeDataset) {
+                            ActiveDataset.ACH025 -> "ACH025"
+                            ActiveDataset.AEB905 -> "AEB905"
+                            ActiveDataset.ACG972 -> "ACG972"
+                            else -> "PG001"
+                        }
                         Text(
                             "$datasetName SKU Catalogue (${state.catalog.size} Records · Available: $availCount · Unavailable: $unavailCount · %.2f%% Availability)".format(availPct),
                             style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
@@ -717,6 +739,7 @@ private fun CaptureScreen(state: ComplianceState, model: ComplianceViewModel) {
             )
             Text(
                 text = when (state.activeDataset) {
+                    ActiveDataset.ACG972 -> "Extracting SIFT descriptors & RANSAC homography verification for ACG972."
                     ActiveDataset.ACH025 -> "Extracting SIFT descriptors, Lowe ratio matching & RANSAC verification."
                     ActiveDataset.AEB905 -> "Extracting SIFT descriptors & RANSAC homography verification for AEB905."
                     ActiveDataset.PG001 -> "Executing template correlation, frame anchor validation, and empty slot detection."
@@ -757,7 +780,8 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
             ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        when (state.activeDataset) {
+                        state.selectedDisplayId?.let { "Display $it Compliance Results" } ?: when (state.activeDataset) {
+                            ActiveDataset.ACG972 -> "ACG972 Cooking & Olive Oil Compliance Results"
                             ActiveDataset.ACH025 -> "ACH025 Real-Retail Compliance Results"
                             ActiveDataset.AEB905 -> "AEB905 Health & Beauty Compliance Results"
                             ActiveDataset.PG001 -> "PG001 Confectionery Compliance Results"
@@ -780,14 +804,14 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                             Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) {
+                            if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) {
                                 StatCard("Extra Facings", "$extraFacings", Color(0xFF29B6F6), Modifier.weight(1f))
                             }
                             StatCard("Uncertain", "$uncertain", Color(0xFFFFB300), Modifier.weight(1f))
                         }
-                        if (state.activeDataset == ActiveDataset.AEB905) {
+                        if (state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) {
                             Spacer(Modifier.height(4.dp))
-                            val famMatches = state.findings.count { !it.explanation.contains("Family=FAMILY_MISMATCH") }
+                            val famMatches = state.findings.count { it.observed?.sku != null && it.verdict != Verdict.MISMATCH }
                             val famMismatches = state.findings.size - famMatches
                             val skuMatchesCount = matches
                             val skuMismatchesCount = mismatches
@@ -821,9 +845,9 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                                     style = MaterialTheme.typography.labelMedium,
                                     color = MaterialTheme.colorScheme.onPrimaryContainer
                                 )
-                                if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) {
-                                    val famPct = state.familyCompliancePercent ?: 100.0
-                                    val skuPct = state.compliancePercent ?: 25.0
+                                if (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) {
+                                    val famPct = state.familyCompliancePercent ?: 0.0
+                                    val skuPct = state.compliancePercent ?: 0.0
                                     Text(
                                         "Family: %.2f%% · Exact SKU: %.2f%%".format(famPct, skuPct),
                                         style = MaterialTheme.typography.titleLarge.copy(
@@ -1022,9 +1046,9 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
                 Verdict.UNCERTAIN -> Color(0xFFFFB300)
             }
             val verdictBadgeText = when {
-                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) && result.verdict == Verdict.MATCH -> "Match Candidate"
-                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) && result.verdict == Verdict.MISMATCH -> "Mismatch Candidate"
-                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905) && result.verdict == Verdict.EXTRA_FACING -> "Extra Facing"
+                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) && result.verdict == Verdict.MATCH -> "Match Candidate"
+                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) && result.verdict == Verdict.MISMATCH -> "Mismatch Candidate"
+                (state.activeDataset == ActiveDataset.ACH025 || state.activeDataset == ActiveDataset.AEB905 || state.activeDataset == ActiveDataset.ACG972) && result.verdict == Verdict.EXTRA_FACING -> "Extra Facing"
                 else -> result.verdict.label
             }
 

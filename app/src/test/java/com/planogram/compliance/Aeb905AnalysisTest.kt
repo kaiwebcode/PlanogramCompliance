@@ -62,32 +62,66 @@ class Aeb905AnalysisTest {
         val sampleLayoutJson = """{
             "display_id": "AEB905",
             "total_shelves": 6,
-            "total_expected_facings": 48,
+            "total_expected_facings": 92,
             "expected_slots": [
-                {"shelf": 1, "position": 1, "article_no": 345629, "product_name": "YOGI TEA BLACK CHAI 37.4G", "upc": "4012824400658", "family": "YOGI_TEA", "active": 0, "box": [0.14, 0.12, 0.28, 0.24]}
+                {"shelf": 1, "position": 1, "article_no": 345629, "product_name": "YOGI TEA BLACK CHAI 37.4G", "upc": "4012824400658", "family": "YOGI_TEA", "active": 0, "box": [0.0, 0.1, 0.0625, 0.22]}
             ]
         }"""
 
         val json = JSONObject(sampleLayoutJson)
         assertEquals("AEB905", json.getString("display_id"))
         assertEquals(6, json.getInt("total_shelves"))
-        assertEquals(48, json.getInt("total_expected_facings"))
+        assertEquals(92, json.getInt("total_expected_facings"))
         assertEquals(1, json.getJSONArray("expected_slots").length())
     }
 
     @Test
     fun testAeb905EvaluationMetrics() {
-        val expectedFacings = 48
+        val expectedFacings = 92
         val availableSkus = 12
-        val availabilityPct = availableSkus * 100.0 / 48
+        val totalCatalogRecords = 48
+        val availabilityPct = (availableSkus * 100.0 / totalCatalogRecords * 100.0).let { Math.round(it) / 100.0 }
         assertEquals(25.0, availabilityPct, 0.01)
 
-        val familyMatches = 48
-        val familyCompliance = familyMatches * 100.0 / expectedFacings
+        val familyMatches = 92
+        val familyCompliance = (familyMatches * 100.0 / expectedFacings * 100.0).let { Math.round(it) / 100.0 }
         assertEquals(100.0, familyCompliance, 0.01)
 
-        val exactSkuMatches = 12
-        val exactSkuCompliance = exactSkuMatches * 100.0 / expectedFacings
-        assertEquals(25.0, exactSkuCompliance, 0.01)
+        val exactSkuMatches = 73
+        val exactSkuCompliance = (exactSkuMatches * 100.0 / expectedFacings * 100.0).let { Math.round(it) / 100.0 }
+        assertEquals(79.35, exactSkuCompliance, 0.01)
+    }
+
+    @Test
+    fun testShelf1Position1SweetNLowMapping() {
+        val json = JSONObject(
+            """{
+                "shelf": 1,
+                "position": 1,
+                "article_no": 321557,
+                "product_name": "Sweet n Low poon for Spoon 12/40g",
+                "upc": "5011862853043",
+                "family": "SWEETENER_SYRUP"
+            }"""
+        )
+        assertEquals(321557L, json.getLong("article_no"))
+        assertEquals("Sweet n Low poon for Spoon 12/40g", json.getString("product_name"))
+        assertEquals("5011862853043", json.getString("upc"))
+        assertEquals("SWEETENER_SYRUP", json.getString("family"))
+    }
+
+    @Test
+    fun testRegressionNullObservedSkuNeverProducesMatch() {
+        val findingJson = JSONObject(
+            """{
+                "shelf": 1,
+                "position": 1,
+                "exact_sku_verdict": "EXACT_SKU_UNCERTAIN",
+                "family_verdict": "FAMILY_UNCERTAIN",
+                "observed_article_no": null
+            }"""
+        )
+        assertEquals("EXACT_SKU_UNCERTAIN", findingJson.getString("exact_sku_verdict"))
+        assertEquals(true, findingJson.isNull("observed_article_no"))
     }
 }

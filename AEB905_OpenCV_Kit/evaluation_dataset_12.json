@@ -1,0 +1,182 @@
+[
+  {
+    "shelf": 1,
+    "position": 1,
+    "expected_article_no": "345629",
+    "expected_product_name": "YOGI TEA BLACK CHAI 37.4G",
+    "family": "YOGI_TEA",
+    "box": [
+      0.0,
+      0.1,
+      0.0625,
+      0.22
+    ],
+    "act_ocr_text": "99",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 1,
+    "position": 6,
+    "expected_article_no": "298475",
+    "expected_product_name": "HL NATURELAND MAPLE SPRUP 12/250ML",
+    "family": "NATURELAND",
+    "box": [
+      0.3125,
+      0.1,
+      0.375,
+      0.22
+    ],
+    "act_ocr_text": "698",
+    "exp_ocr_text": "frenchronse"
+  },
+  {
+    "shelf": 2,
+    "position": 2,
+    "expected_article_no": "413957",
+    "expected_product_name": "CAPILANO ORGANIC HONEY SQUEEZE 8/340G",
+    "family": "ORGANICS",
+    "box": [
+      0.0625,
+      0.22,
+      0.125,
+      0.34
+    ],
+    "act_ocr_text": "",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 2,
+    "position": 8,
+    "expected_article_no": "345636",
+    "expected_product_name": "HL  YOGI TEA IMMUNE SUPPORT TEA BAG 34.0G",
+    "family": "YOGI_TEA",
+    "box": [
+      0.4375,
+      0.22,
+      0.5,
+      0.34
+    ],
+    "act_ocr_text": "talm RGANIC TIWONL NFLSION",
+    "exp_ocr_text": "nic Orne"
+  },
+  {
+    "shelf": 3,
+    "position": 3,
+    "expected_article_no": "345634",
+    "expected_product_name": "HL YOGI TEA GINGER LEMON 30.6G",
+    "family": "YOGI_TEA",
+    "box": [
+      0.1429,
+      0.34,
+      0.2143,
+      0.46
+    ],
+    "act_ocr_text": "17.99 ortanlcs",
+    "exp_ocr_text": "ramo eneres"
+  },
+  {
+    "shelf": 3,
+    "position": 10,
+    "expected_article_no": "321557",
+    "expected_product_name": "Sweet n Low poon for Spoon 12/40g",
+    "family": "SWEETENER_SYRUP",
+    "box": [
+      0.6429,
+      0.34,
+      0.7143,
+      0.46
+    ],
+    "act_ocr_text": "coconm milk",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 4,
+    "position": 1,
+    "expected_article_no": "424226",
+    "expected_product_name": "HL O ORGNC HERBAL TEA DETOX 6/16CT",
+    "family": "ORGANICS",
+    "box": [
+      0.0,
+      0.46,
+      0.0667,
+      0.58
+    ],
+    "act_ocr_text": "",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 4,
+    "position": 7,
+    "expected_article_no": "324671",
+    "expected_product_name": "HL NATURELAND FOREST HNY 6/500G",
+    "family": "NATURELAND",
+    "box": [
+      0.4,
+      0.46,
+      0.4667,
+      0.58
+    ],
+    "act_ocr_text": "",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 5,
+    "position": 4,
+    "expected_article_no": "394573",
+    "expected_product_name": "HL PUKKA EARL GREY ORGANIC BLACK TEA 40G",
+    "family": "PUKKA_TEA",
+    "box": [
+      0.2,
+      0.58,
+      0.2667,
+      0.7
+    ],
+    "act_ocr_text": "Feel Pu",
+    "exp_ocr_text": "StomachEase"
+  },
+  {
+    "shelf": 5,
+    "position": 12,
+    "expected_article_no": "345635",
+    "expected_product_name": "HL YOGITEA THROAT COMFORT 32.3G",
+    "family": "YOGI_TEA",
+    "box": [
+      0.7333,
+      0.58,
+      0.8,
+      0.7
+    ],
+    "act_ocr_text": "MAP",
+    "exp_ocr_text": ""
+  },
+  {
+    "shelf": 6,
+    "position": 2,
+    "expected_article_no": "371553",
+    "expected_product_name": "HL TROPICANA SLIM SWT SYRUP 12/350GM",
+    "family": "SWEETENER_SYRUP",
+    "box": [
+      0.0625,
+      0.7,
+      0.125,
+      0.88
+    ],
+    "act_ocr_text": "",
+    "exp_ocr_text": "PURKa caff grey"
+  },
+  {
+    "shelf": 6,
+    "position": 14,
+    "expected_article_no": "381347",
+    "expected_product_name": "HL PUKKA THREE GINGER ORGANIC HERBAL TEA 36G",
+    "family": "PUKKA_TEA",
+    "box": [
+      0.8125,
+      0.7,
+      0.875,
+      0.88
+    ],
+    "act_ocr_text": "",
+    "exp_ocr_text": ""
+  }
+]
