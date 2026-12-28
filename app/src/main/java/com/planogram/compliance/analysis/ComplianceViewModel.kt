@@ -39,6 +39,8 @@ internal enum class ActiveDataset(val label: String, val description: String) {
 internal data class ComplianceState(
     val selectedDisplayId: String? = null,
     val selectedStore: String? = null,
+    val selectedDisplayNumber: Int? = null,
+    val totalDisplaysCount: Int = 114,
     val activeDataset: ActiveDataset = ActiveDataset.ACG972,
     val step: Step = Step.APPROVED,
     val expected: Bitmap? = null,
@@ -71,11 +73,21 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
 
     fun error(message: String) = mutableState.update { it.copy(error = message) }
 
-    fun loadDynamicDisplay(displayId: String, store: String) {
-        android.util.Log.d("ComplianceVM", "loadDynamicDisplay called for DisplayID=$displayId, Store=$store")
+    fun loadDynamicDisplay(
+        displayId: String,
+        store: String,
+        displayIndex: Int? = null,
+        totalDisplays: Int? = null
+    ) {
+        android.util.Log.d("ComplianceVM", "loadDynamicDisplay called for DisplayID=$displayId, Store=$store, index=$displayIndex")
         val database = com.planogram.compliance.data.room.AppDatabase.getDatabase(app)
         val repository = com.planogram.compliance.data.room.DisplayRepository(database.displayDao(), database.skuDao())
         work("Loading display $displayId ($store) from Room…", "Could not load display $displayId.") {
+            val allDisplays = repository.getAllDisplaysList()
+            val calculatedIndex = displayIndex?.takeIf { it > 0 }
+                ?: (allDisplays.indexOfFirst { it.displayId == displayId && it.store == store }.takeIf { it >= 0 }?.plus(1))
+            val totalCount = totalDisplays?.takeIf { it > 0 } ?: allDisplays.size.takeIf { it > 0 } ?: 114
+
             val displayWithSkus = repository.getDisplayWithSkus(displayId, store)
             if (displayWithSkus != null) {
                 val display = displayWithSkus.display
@@ -133,6 +145,8 @@ internal class ComplianceViewModel(private val app: Application) : AndroidViewMo
                     it.copy(
                         selectedDisplayId = displayId,
                         selectedStore = store,
+                        selectedDisplayNumber = calculatedIndex,
+                        totalDisplaysCount = totalCount,
                         expected = expectedBitmap,
                         actual = actualBitmap,
                         catalog = catalogList,

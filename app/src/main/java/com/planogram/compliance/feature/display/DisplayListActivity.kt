@@ -11,12 +11,13 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -24,6 +25,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -67,11 +69,17 @@ class DisplayListActivity : ComponentActivity() {
                         contentPadding = PaddingValues(16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
-                        items(displays, key = { "${it.store}-${it.displayId}" }) { display ->
-                            DisplayItemCard(display) {
+                        itemsIndexed(displays, key = { _, display -> "${display.store}-${display.displayId}" }) { index, display ->
+                            DisplayItemCard(
+                                display = display,
+                                number = index + 1,
+                                totalCount = displays.size
+                            ) {
                                 val intent = Intent(this@DisplayListActivity, MainActivity::class.java).apply {
                                     putExtra("DISPLAY_ID", display.displayId)
                                     putExtra("STORE", display.store)
+                                    putExtra("DISPLAY_INDEX", index + 1)
+                                    putExtra("TOTAL_DISPLAYS", displays.size)
                                 }
                                 startActivity(intent)
                             }
@@ -84,7 +92,12 @@ class DisplayListActivity : ComponentActivity() {
 }
 
 @Composable
-private fun DisplayItemCard(display: DisplayEntity, onClick: () -> Unit) {
+private fun DisplayItemCard(
+    display: DisplayEntity,
+    number: Int,
+    totalCount: Int,
+    onClick: () -> Unit
+) {
     Card(
         shape = RoundedCornerShape(16.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
@@ -98,6 +111,29 @@ private fun DisplayItemCard(display: DisplayEntity, onClick: () -> Unit) {
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                ) {
+                    Text(
+                        text = "Display #$number of $totalCount",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                    )
+                }
+                Text(
+                    text = "Store: ${display.store}",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
             Text(
                 text = "Display ID: ${display.displayId}",
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
@@ -108,7 +144,7 @@ private fun DisplayItemCard(display: DisplayEntity, onClick: () -> Unit) {
             if (!imageUrl.isNullOrBlank()) {
                 SubcomposeAsyncImage(
                     model = imageUrl,
-                    contentDescription = "Display ${display.displayId}",
+                    contentDescription = "Display #$number (${display.displayId})",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
                         .fillMaxWidth()

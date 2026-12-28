@@ -19,12 +19,14 @@ class MainActivity : ComponentActivity() {
 
         val displayId = intent.getStringExtra("DISPLAY_ID")
         val store = intent.getStringExtra("STORE")
-        Log.d("MainActivity", "MainActivity created with DISPLAY_ID=$displayId, STORE=$store")
+        val displayIndex = if (intent.hasExtra("DISPLAY_INDEX")) intent.getIntExtra("DISPLAY_INDEX", -1).takeIf { it > 0 } else null
+        val totalDisplays = if (intent.hasExtra("TOTAL_DISPLAYS")) intent.getIntExtra("TOTAL_DISPLAYS", 114).takeIf { it > 0 } else null
+        Log.d("MainActivity", "MainActivity created with DISPLAY_ID=$displayId, STORE=$store, DISPLAY_INDEX=$displayIndex, TOTAL_DISPLAYS=$totalDisplays")
 
         if (!displayId.isNullOrEmpty() && !store.isNullOrEmpty()) {
-            viewModel.loadDynamicDisplay(displayId, store)
+            viewModel.loadDynamicDisplay(displayId, store, displayIndex, totalDisplays)
         } else {
-            viewModel.loadDynamicDisplay("ACG972", "S507")
+            viewModel.loadDynamicDisplay("ACG972", "S507", 1, 114)
         }
 
         setContent {

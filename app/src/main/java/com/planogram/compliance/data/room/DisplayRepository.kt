@@ -7,6 +7,7 @@ class DisplayRepository(private val displayDao: DisplayDao, private val skuDao: 
 
     suspend fun getDisplayCount(): Int = displayDao.getDisplayCount()
     suspend fun getSkuCount(): Int = skuDao.getSkuCount()
+    suspend fun getAllDisplaysList(): List<DisplayEntity> = displayDao.getAllDisplaysList()
 
     suspend fun getDisplayWithSkus(displayId: String, store: String): DisplayWithSkus? {
         return displayDao.getDisplayWithSkus(displayId, store)
