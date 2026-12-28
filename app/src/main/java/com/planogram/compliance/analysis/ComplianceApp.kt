@@ -54,7 +54,11 @@ internal fun ComplianceApp(model: ComplianceViewModel = viewModel()) {
                 title = {
                     Column {
                         Text(
-                            state.selectedDisplayId?.let { "Display $it (${state.selectedStore ?: "S507"})" } ?: "Planogram Compliance",
+                            state.selectedDisplayId?.let { id ->
+                                state.selectedDisplayNumber?.let { num ->
+                                    "Display #$num of ${state.totalDisplaysCount} ($id - ${state.selectedStore ?: "S507"})"
+                                } ?: "Display $id (${state.selectedStore ?: "S507"})"
+                            } ?: "Planogram Compliance",
                             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
                         )
                         Text(
@@ -780,7 +784,11 @@ private fun ResultScreen(state: ComplianceState, model: ComplianceViewModel) {
             ) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        state.selectedDisplayId?.let { "Display $it Compliance Results" } ?: when (state.activeDataset) {
+                        state.selectedDisplayId?.let { id ->
+                            state.selectedDisplayNumber?.let { num ->
+                                "Display #$num of ${state.totalDisplaysCount} ($id) Compliance Results"
+                            } ?: "Display $id Compliance Results"
+                        } ?: when (state.activeDataset) {
                             ActiveDataset.ACG972 -> "ACG972 Cooking & Olive Oil Compliance Results"
                             ActiveDataset.ACH025 -> "ACH025 Real-Retail Compliance Results"
                             ActiveDataset.AEB905 -> "AEB905 Health & Beauty Compliance Results"
